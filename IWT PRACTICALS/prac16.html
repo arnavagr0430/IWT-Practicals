@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT CORNER</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.45;
+            color: darkslategray;
+            background-color: whitesmoke;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Solid dark-blue header */
+        .top-header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+        }
+
+        .top-header h1 {
+            margin: 0 0 4px 0;
+            font-size: 24px;
+        }
+
+        .tagline {
+            margin: 0 0 8px 0;
+            font-size: 14px;
+            color: lightgray;
+        }
+
+        .nav-bar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 4px 8px;
+            margin: 0 4px;
+        }
+
+        /* PSEUDO-CLASS :hover on nav links */
+        .nav-bar a:hover {
+            background-color: steelblue;
+            color: white;
+        }
+
+        /* PSEUDO-CLASS :active when nav link is pressed */
+        .nav-bar a:active {
+            background-color: gold;
+            color: navy;
+        }
+
+        .page-wrap {
+            width: 94%;
+            margin: 12px auto;
+        }
+
+        .box-section {
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 12px 14px;
+            margin-bottom: 12px;
+        }
+
+        .box-section h2 {
+            margin: 0 0 8px 0;
+            font-size: 18px;
+            color: navy;
+        }
+
+        /* PSEUDO-ELEMENT ::before adds a decorative bar before section headings */
+        .box-section h2::before {
+            content: "| ";
+            color: steelblue;
+            font-weight: bold;
+        }
+
+        /* PSEUDO-ELEMENT ::after adds a subtle separator after section headings */
+        .box-section h2::after {
+            content: " :";
+            color: steelblue;
+        }
+
+        /* Important Notices list */
+        .notice-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 6px 0 0 0;
+        }
+
+        .notice-list li {
+            border: 1px solid lightgray;
+            background-color: white;
+            padding: 8px 10px;
+            margin-bottom: 8px;
+        }
+
+        /* PSEUDO-ELEMENT ::before adds a label before each notice without HTML */
+        .notice-list li::before {
+            content: "Notice: ";
+            font-weight: bold;
+            color: navy;
+        }
+
+        /* PSEUDO-ELEMENT ::after adds a small tag after each notice without HTML */
+        .notice-list li::after {
+            content: " [Update]";
+            font-size: 12px;
+            color: steelblue;
+            font-weight: bold;
+        }
+
+        /* PSEUDO-CLASS :first-child styles the first notice */
+        .notice-list li:first-child {
+            border-left: 4px solid navy;
+        }
+
+        /* PSEUDO-CLASS :last-child removes bottom margin on the last notice */
+        .notice-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* PSEUDO-CLASS :nth-child(2) gives the second notice a light grey tint */
+        .notice-list li:nth-child(2) {
+            background-color: whitesmoke;
+        }
+
+        /* Student Facilities row using Flexbox */
+        .facility-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        .facility-card {
+            flex-basis: 31%;
+            flex-grow: 1;
+            border: 1px solid lightgray;
+            background-color: white;
+            padding: 10px 12px;
+        }
+
+        /* PSEUDO-CLASS :nth-child(even) shades every second facility card */
+        .facility-card:nth-child(even) {
+            background-color: aliceblue;
+        }
+
+        .facility-card h3 {
+            margin: 0 0 4px 0;
+            font-size: 15px;
+            color: navy;
+        }
+
+        /* PSEUDO-ELEMENT ::after adds a label after facility headings */
+        .facility-card h3::after {
+            content: " - Campus";
+            font-size: 12px;
+            color: steelblue;
+        }
+
+        .facility-card p {
+            margin: 0;
+            font-size: 13px;
+        }
+
+        /* Useful links and simple input */
+        .link-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 6px 0 10px 0;
+        }
+
+        .link-list li {
+            margin-bottom: 6px;
+        }
+
+        .link-list a {
+            color: navy;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .link-list a:hover {
+            text-decoration: underline;
+            color: steelblue;
+        }
+
+        .link-list a:active {
+            color: gold;
+        }
+
+        .quick-filter {
+            margin-top: 8px;
+        }
+
+        .quick-filter label {
+            font-weight: bold;
+            margin-right: 6px;
+        }
+
+        .quick-filter input {
+            padding: 5px 8px;
+            border: 1px solid gray;
+            font-size: 13px;
+        }
+
+        /* PSEUDO-CLASS :focus highlights the input when focused */
+        .quick-filter input:focus {
+            border: 2px solid navy;
+            background-color: aliceblue;
+            outline: none;
+        }
+
+        .site-footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px 14px;
+            font-size: 13px;
+        }
+
+        .site-footer p {
+            margin: 2px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="home" class="top-header">
+        <h1>STUDENT CORNER</h1>
+        <p class="tagline">Information and Updates for Students</p>
+        <nav class="nav-bar">
+            <a href="#home">Home</a> |
+            <a href="#notices">Notices</a> |
+            <a href="#facilities">Facilities</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-wrap">
+
+        <section class="box-section">
+            <h2>Welcome to Student Corner</h2>
+            <p>
+                Welcome to Student Corner, a simple page that brings together important notices,
+                campus facilities, and helpful links for college students in one place.
+            </p>
+        </section>
+
+        <section id="notices" class="box-section">
+            <h2>Important Notices</h2>
+            <ul class="notice-list">
+                <li>Upcoming examination schedule has been shared with all batches; check exam dates early.</li>
+                <li>Library timing information: reading hall and book desk remain open during regular hours.</li>
+                <li>Assignment submission reminder: submit lab work and coursework before the due date.</li>
+            </ul>
+        </section>
+
+        <section id="facilities" class="box-section">
+            <h2>Student Facilities</h2>
+            <div class="facility-row">
+                <article class="facility-card">
+                    <h3>Library</h3>
+                    <p>Quiet study space with textbooks, reference material, and reading seating for students.</p>
+                </article>
+
+                <article class="facility-card">
+                    <h3>Computer Lab</h3>
+                    <p>Systems with required software and lab tools for coding, practice, and coursework.</p>
+                </article>
+
+                <article class="facility-card">
+                    <h3>Sports Facilities</h3>
+                    <p>Outdoor and indoor spaces where students can stay active and unwind after classes.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="box-section">
+            <h2>Useful Links</h2>
+            <ul class="link-list">
+                <li><a href="#notices">Academic Calendar</a></li>
+                <li><a href="#notices">Examination Information</a></li>
+                <li><a href="#facilities">Student Resources</a></li>
+            </ul>
+
+            <div class="quick-filter">
+                <label for="topic-input">Filter Topic:</label>
+                <input id="topic-input" type="text" placeholder="Type notice or facility">
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>STUDENT CORNER</p>
+        <p>&copy; 2026 STUDENT CORNER. Simple student information page.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRAVEL WORLD</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.45;
+            color: darkslategray;
+            background-color: lavender;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Keyframe animation for a gentle badge motion */
+        @keyframes gentle-float {
+            0% {
+                transform: translateY(0px) rotate(-2deg);
+            }
+            50% {
+                transform: translateY(-3px) rotate(2deg);
+            }
+            100% {
+                transform: translateY(0px) rotate(-2deg);
+            }
+        }
+
+        .top-header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+        }
+
+        .top-header h1 {
+            margin: 0 0 4px 0;
+            font-size: 24px;
+        }
+
+        .tagline {
+            margin: 0 0 8px 0;
+            font-size: 14px;
+            color: lightgray;
+        }
+
+        .trip-badge {
+            display: inline-block;
+            background-color: steelblue;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 2px 8px;
+            margin-bottom: 8px;
+            border: 1px solid white;
+            animation: gentle-float 3s ease-in-out infinite;
+        }
+
+        .nav-bar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 10px;
+            transition: color 0.25s ease;
+        }
+
+        .nav-bar a:hover {
+            color: gold;
+        }
+
+        .page-container {
+            width: 94%;
+            margin: 12px auto;
+        }
+
+        .info-section,
+        .destinations-section {
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 12px 14px;
+            margin-bottom: 12px;
+        }
+
+        .info-section h2,
+        .destinations-section h2 {
+            margin: 0 0 6px 0;
+            font-size: 18px;
+            color: navy;
+        }
+
+        .info-section p {
+            margin: 0;
+        }
+
+        /* Four destination cards across the page */
+        .dest-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .dest-card {
+            flex-basis: 23.5%;
+            flex-grow: 1;
+            background-color: white;
+            border: 1px solid steelblue;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        /* Subtle card scale and border transition on hover */
+        .dest-card:hover {
+            transform: scale(1.02);
+            border-color: navy;
+        }
+
+        .img-frame {
+            width: 100%;
+            height: 110px;
+            overflow: hidden;
+            border: 1px solid lightgray;
+            background-color: whitesmoke;
+            margin-bottom: 8px;
+        }
+
+        .dest-img {
+            width: 100%;
+            height: 100%;
+            transition: transform 0.35s ease;
+        }
+
+        /* Image zooms slightly on card hover */
+        .dest-card:hover .dest-img {
+            transform: scale(1.08);
+        }
+
+        .dest-card h3 {
+            margin: 0 0 4px 0;
+            font-size: 16px;
+            color: navy;
+        }
+
+        .dest-card p {
+            margin: 0 0 10px 0;
+            font-size: 13px;
+        }
+
+        .explore-btn {
+            display: inline-block;
+            align-self: flex-start;
+            background-color: navy;
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            padding: 5px 10px;
+            border: 1px solid navy;
+            transition: background-color 0.25s ease, transform 0.25s ease;
+        }
+
+        /* Button shifts slightly with translate() and changes color smoothly */
+        .explore-btn:hover {
+            background-color: steelblue;
+            border-color: steelblue;
+            transform: translate(3px, -2px);
+        }
+
+        .site-footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px 14px;
+            font-size: 13px;
+        }
+
+        .site-footer p {
+            margin: 2px 0;
+        }
+
+        @media (max-width: 900px) {
+            .dest-card {
+                flex-basis: 47%;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .dest-card {
+                flex-basis: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="home" class="top-header">
+        <h1>TRAVEL WORLD</h1>
+        <p class="tagline">Explore Places, Make Memories</p>
+        <div class="trip-badge">Top Picks</div>
+        <nav class="nav-bar">
+            <a href="#home">Home</a> |
+            <a href="#destinations">Destinations</a> |
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+
+        <section class="info-section">
+            <h2>Explore the World</h2>
+            <p>
+                Discover popular travel spots that offer scenic hills, rich heritage, coastal views, and
+                relaxing getaways for students and travelers.
+            </p>
+        </section>
+
+        <section id="destinations" class="destinations-section">
+            <h2>Popular Destinations</h2>
+
+            <div class="dest-row">
+                <article class="dest-card">
+                    <div>
+                        <div class="img-frame">
+                            <img src="D:\html images\manali.webp" alt="Manali" class="dest-img">
+                        </div>
+                        <h3>Manali</h3>
+                        <p>Known for its mountains and scenic beauty.</p>
+                    </div>
+                    <a href="#destinations" class="explore-btn">Explore More</a>
+                </article>
+
+                <article class="dest-card">
+                    <div>
+                        <div class="img-frame">
+                            <img src="D:\html images\jaipur.webp" alt="Jaipur" class="dest-img">
+                        </div>
+                        <h3>Jaipur</h3>
+                        <p>Famous for its forts and historical places.</p>
+                    </div>
+                    <a href="#destinations" class="explore-btn">Explore More</a>
+                </article>
+
+                <article class="dest-card">
+                    <div>
+                        <div class="img-frame">
+                            <img src="D:\html images\goa.webp" alt="Goa" class="dest-img">
+                        </div>
+                        <h3>Goa</h3>
+                        <p>Known for its beaches and coastal attractions.</p>
+                    </div>
+                    <a href="#destinations" class="explore-btn">Explore More</a>
+                </article>
+
+                <article class="dest-card">
+                    <div>
+                        <div class="img-frame">
+                            <img src="D:\html images\shimla.webp" alt="Shimla" class="dest-img">
+                        </div>
+                        <h3>Shimla</h3>
+                        <p>A popular hill station with beautiful views.</p>
+                    </div>
+                    <a href="#destinations" class="explore-btn">Explore More</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="info-section">
+            <h2>About</h2>
+            <p>
+                Travel World is a simple showcase page created to present well-known destinations with
+                clear cards, smooth hover effects, and easy-to-read travel summaries.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>TRAVEL WORLD</p>
+        <p>&copy; 2026 TRAVEL WORLD. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

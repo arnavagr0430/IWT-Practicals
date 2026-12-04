@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Online Registration Portal</title>
+</head>
+<body bgcolor="cornsilk">
+
+    <!-- Header Section -->
+    <header>
+        <h1 align="center">CHITKARA UNIVERSITY</h1>
+        <h2 align="center">Student Online Registration Portal</h2>
+        <p align="center">Please fill in your academic details below to complete your university registration.</p>
+        <hr>
+    </header>
+
+    <!-- Main Registration Form -->
+    <main>
+        <form action="#register" method="get">
+
+            <!-- Personal Information Fieldset -->
+            <fieldset>
+                <legend>
+                    <img src="D:\html images\Screenshot 2026-10-16 005647.png" alt="User Icon" width="30" height="30" align="absmiddle">
+                    <b>Personal Information</b>
+                </legend>
+                
+                <table width="100%" border="0" cellpadding="6">
+                    <tr>
+                        <td width="50%" valign="top">
+                            <label for="fullname"><b>Full Name:</b></label><br>
+                            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required size="35">
+                        </td>
+                        <td width="50%" valign="top">
+                            <label for="rollno"><b>Roll Number:</b></label><br>
+                            <input type="text" id="rollno" name="rollno" placeholder="e.g. 2610990430" required size="35">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="50%" valign="top">
+                            <label for="guardian"><b>Father's / Guardian's Name:</b></label><br>
+                            <input type="text" id="guardian" name="guardian" placeholder="Enter guardian's name" required size="35">
+                        </td>
+                        <td width="50%" valign="top">
+                            <label for="password"><b>Portal Password:</b></label><br>
+                            <input type="password" id="password" name="password" placeholder="At least 6 characters" minlength="6" required size="35">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="50%" valign="top" colspan="2">
+                            <label><b>Gender:</b></label><br>
+                            <input type="radio" id="male" name="gender" value="male" required>
+                            <label for="male">Male</label> &nbsp;&nbsp;
+                            <input type="radio" id="female" name="gender" value="female">
+                            <label for="female">Female</label> &nbsp;&nbsp;
+                            <input type="radio" id="other" name="gender" value="other">
+                            <label for="other">Other</label>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+            <br>
+
+            <!-- Academic & Interests Fieldset -->
+            <fieldset>
+                <legend>
+                    <img src="D:\html images\gradcap.webp" alt="Graduation Cap Icon" width="30" height="30" align="absmiddle">
+                    <b>Academic & Interests</b>
+                </legend>
+
+                <table width="100%" border="0" cellpadding="6">
+                    <tr>
+                        <td width="50%" valign="top">
+                            <label for="branch"><b>Select Branch / Department:</b></label><br>
+                            <select id="branch" name="branch" required>
+                                <option value="">-- Choose Your Branch --</option>
+                                <option value="cse">Computer Science & Engineering (CSE)</option>
+                                <option value="ece">Electronics & Communication (ECE)</option>
+                                <option value="me">Mechanical Engineering (ME)</option>
+                            </select>
+                            <br><br>
+                            <label><b>Current Academic Year & Semester:</b></label><br>
+                            <input type="radio" id="year1" name="year" value="1st Year" required>
+                            <label for="year1">1st Year</label> &nbsp;
+                            <input type="radio" id="year2" name="year" value="2nd Year">
+                            <label for="year2">2nd Year</label> &nbsp;
+                            <select name="semester">
+                                <option value="sem1">Semester 1</option>
+                                <option value="sem2">Semester 2</option>
+                            </select>
+                        </td>
+                        <td width="50%" valign="top">
+                            <label><b>Technical Interests (Select all that apply):</b></label><br>
+                            <input type="checkbox" id="webdev" name="interests" value="Web Development">
+                            <label for="webdev">Web Development</label><br>
+                            <input type="checkbox" id="ai" name="interests" value="AI / Machine Learning">
+                            <label for="ai">AI / Machine Learning</label><br>
+                            <input type="checkbox" id="cyber" name="interests" value="Cyber Security">
+                            <label for="cyber">Cyber Security</label><br>
+                            <input type="checkbox" id="appdev" name="interests" value="App Development">
+                            <label for="appdev">App Development</label>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+            <br>
+
+            <!-- Contact & Address Details Fieldset -->
+            <fieldset>
+                <legend>
+                    <img src="D:\html images\phone-icon.jpg" alt="Phone Icon" width="30" height="30" align="absmiddle">
+                    <b>Contact & Address Details</b>
+                </legend>
+
+                <table width="100%" border="0" cellpadding="6">
+                    <tr>
+                        <td width="50%" valign="top">
+                            <label for="email"><b>Email Address:</b></label><br>
+                            <input type="email" id="email" name="email" placeholder="student@chitkara.edu.in" required size="35">
+                            <br><br>
+                            <label for="phone"><b>Contact Number:</b></label><br>
+                            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required size="35">
+                            <br><br>
+                            <label><b>Student Residence Type:</b></label><br>
+                            <input type="radio" id="hosteller" name="residence" value="Hosteller" required>
+                            <label for="hosteller">Hosteller</label> &nbsp;&nbsp;
+                            <input type="radio" id="dayscholar" name="residence" value="Day Scholar">
+                            <label for="dayscholar">Day Scholar</label>
+                        </td>
+                        <td width="50%" valign="top">
+                            <label for="address"><b>Residential Address:</b></label><br>
+                            <textarea id="address" name="address" rows="5" cols="35" placeholder="Enter your full address..." required></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <hr>
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms"><b>I hereby declare that the information provided above is true and correct to the best of my knowledge.</b></label>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+            <br>
+
+            <!-- Form Action Buttons -->
+            <center>
+                <input type="submit" value="Submit Registration"> &nbsp;&nbsp;
+                <input type="reset" value="Clear Form">
+            </center>
+
+        </form>
+    </main>
+    <hr>
+
+</body>
+</html>

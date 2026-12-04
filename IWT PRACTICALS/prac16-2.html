@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT CORNER</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.45;
+            color: darkslategray;
+            background-color: whitesmoke;
+            margin: 0;
+            padding: 0;
+        }
+
+        .site-header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+        }
+
+        .site-header h1 {
+            margin: 0 0 4px 0;
+            font-size: 23px;
+        }
+
+        .tagline {
+            margin: 0 0 8px 0;
+            font-size: 13px;
+            color: lightgray;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 6px;
+            padding: 2px 4px;
+        }
+
+        /* Pseudo-class :hover changes link color on mouse hover */
+        .nav-links a:hover,
+        .resource-links a:hover {
+            color: steelblue;
+            text-decoration: underline;
+        }
+
+        /* Pseudo-class :active shows a visual change while clicking */
+        .nav-links a:active,
+        .resource-links a:active {
+            color: gold;
+        }
+
+        .page-main {
+            width: 94%;
+            margin: 12px auto;
+        }
+
+        .section-box {
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 12px 14px;
+            margin-bottom: 12px;
+        }
+
+        .section-box h2 {
+            margin: 0 0 8px 0;
+            font-size: 17px;
+            color: navy;
+        }
+
+        .section-box p {
+            margin: 0;
+        }
+
+        /* Pseudo-element ::before before Important Notices heading */
+        .notices-heading::before {
+            content: "[!] ";
+            color: steelblue;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element ::after after Campus Facilities heading */
+        .facilities-heading::after {
+            content: " —";
+            color: steelblue;
+            font-weight: bold;
+        }
+
+        .notice-card {
+            background-color: whitesmoke;
+            border: 1px solid lightgray;
+            padding: 8px 12px;
+            margin-bottom: 8px;
+        }
+
+        .notice-card:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Pseudo-class :first-child styles the first notice box */
+        .notice-card:first-child {
+            border-left: 4px solid navy;
+            background-color: white;
+        }
+
+        /* Pseudo-class :nth-child(even) alternates notice box background */
+        .notice-card:nth-child(even) {
+            background-color: gainsboro;
+        }
+
+        .notice-card h3 {
+            margin: 0 0 3px 0;
+            font-size: 15px;
+            color: navy;
+        }
+
+        .notice-card p {
+            font-size: 13px;
+        }
+
+        /* Campus Facilities in a simple row across full width */
+        .facility-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .facility-card {
+            flex-basis: 31%;
+            flex-grow: 1;
+            background-color: whitesmoke;
+            border: 1px solid lightgray;
+            padding: 10px 12px;
+        }
+
+        /* Pseudo-class :nth-child(even) gives alternating facility card a light tone */
+        .facility-card:nth-child(even) {
+            background-color: gainsboro;
+        }
+
+        .facility-card h3 {
+            margin: 0 0 4px 0;
+            font-size: 15px;
+            color: navy;
+        }
+
+        .facility-card p {
+            font-size: 13px;
+        }
+
+        .resource-links {
+            margin-top: 6px;
+        }
+
+        .resource-links a {
+            display: inline-block;
+            color: navy;
+            font-weight: bold;
+            text-decoration: none;
+            margin-right: 18px;
+        }
+
+        .site-footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px 14px;
+            font-size: 13px;
+        }
+
+        .site-footer p {
+            margin: 2px 0;
+        }
+
+        @media (max-width: 700px) {
+            .facility-card {
+                flex-basis: 100%;
+            }
+
+            .resource-links a {
+                display: block;
+                margin-bottom: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="home" class="site-header">
+        <h1>STUDENT CORNER</h1>
+        <p class="tagline">Useful Information for Every Student</p>
+        <nav class="nav-links">
+            <a href="#home">Home</a> |
+            <a href="#notices">Notices</a> |
+            <a href="#facilities">Facilities</a> |
+            <a href="#resources">Resources</a>
+        </nav>
+    </header>
+
+    <main class="page-main">
+
+        <section class="section-box">
+            <h2>Welcome to Student Corner</h2>
+            <p>
+                Student Corner provides useful college information, important updates and details about
+                facilities available on campus. It helps students stay informed about everyday academic activities.
+            </p>
+        </section>
+
+        <section id="notices" class="section-box">
+            <h2 class="notices-heading">Important Notices</h2>
+
+            <article class="notice-card">
+                <h3>Examination Updates</h3>
+                <p>
+                    Students are advised to check the examination schedule regularly for updated dates and
+                    important instructions.
+                </p>
+            </article>
+
+            <article class="notice-card">
+                <h3>Library Timings</h3>
+                <p>
+                    The college library is available for students during working hours. Students can use it for
+                    reading, studying and accessing academic resources.
+                </p>
+            </article>
+
+            <article class="notice-card">
+                <h3>Assignment Submission</h3>
+                <p>
+                    Students should complete their assignments before the given deadlines and follow the
+                    instructions provided by their respective teachers.
+                </p>
+            </article>
+        </section>
+
+        <section id="facilities" class="section-box">
+            <h2 class="facilities-heading">Campus Facilities</h2>
+
+            <div class="facility-row">
+                <article class="facility-card">
+                    <h3>Library</h3>
+                    <p>A quiet place where students can read books, prepare notes and study.</p>
+                </article>
+
+                <article class="facility-card">
+                    <h3>Computer Lab</h3>
+                    <p>Provides computers and resources for programming and practical learning.</p>
+                </article>
+
+                <article class="facility-card">
+                    <h3>Sports Facilities</h3>
+                    <p>Students can participate in indoor and outdoor games during their free time.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="resources" class="section-box">
+            <h2>Useful Resources</h2>
+            <div class="resource-links">
+                <a href="#resources">Academic Calendar</a>
+                <a href="#resources">Examination Information</a>
+                <a href="#resources">Student Guidelines</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Student Corner. All Rights Reserved.</p>
+        <p>Stay Updated, Stay Informed.</p>
+    </footer>
+
+</body>
+</html>

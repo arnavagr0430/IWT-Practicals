@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAMPUS GENERAL STORE</title>
+    <style>
+        /* Include padding and border inside width and height across the page */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.4;
+            color: darkslategray;
+            background-color: whitesmoke;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header styled with dark navy background and white text */
+        .store-header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            border-bottom: 3px solid steelblue;
+        }
+
+        .store-header h1 {
+            margin: 0 0 4px 0;
+            font-size: 24px;
+        }
+
+        .tagline {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+            color: gold;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 12px;
+            padding: 4px 8px;
+            border: 1px solid steelblue;
+            background-color: steelblue;
+        }
+
+        /* Main container spans most of the available width */
+        .page-wrapper {
+            width: 94%;
+            margin: 12px auto;
+        }
+
+        .info-section {
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 12px 16px;
+            margin-bottom: 12px;
+        }
+
+        .info-section h2 {
+            margin: 0 0 6px 0;
+            font-size: 18px;
+            color: navy;
+        }
+
+        .info-section p {
+            margin: 0;
+        }
+
+        /* Products container */
+        .products-section {
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 12px 16px;
+            margin-bottom: 12px;
+        }
+
+        .products-section h2 {
+            margin: 0 0 10px 0;
+            font-size: 18px;
+            color: navy;
+        }
+
+        /* Two cards side by side in each row */
+        .card-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+
+        .card-row:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Consistent card width, height, border, background, and padding */
+        .product-card {
+            width: 48.5%;
+            height: 155px;
+            background-color: aliceblue;
+            border: 2px solid steelblue;
+            padding: 10px 12px;
+            margin: 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .product-img {
+            width: 85px;
+            height: 85px;
+            border: 1px solid lightgray;
+            background-color: white;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+
+        .product-details {
+            width: 100%;
+        }
+
+        .product-title {
+            margin: 0 0 3px 0;
+            font-size: 16px;
+            color: navy;
+        }
+
+        .product-price {
+            display: inline-block;
+            font-weight: bold;
+            color: darkslategray;
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 1px 6px;
+            margin-bottom: 4px;
+            font-size: 13px;
+        }
+
+        .product-desc {
+            margin: 0 0 8px 0;
+            font-size: 13px;
+            color: darkslategray;
+        }
+
+        /* Simple button-like link element */
+        .view-btn {
+            display: inline-block;
+            background-color: navy;
+            color: white;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 5px 10px;
+            border: 1px solid navy;
+        }
+
+        /* Why Shop With Us list */
+        .reasons-list {
+            margin: 6px 0 0 0;
+            padding-left: 20px;
+        }
+
+        .reasons-list li {
+            margin-bottom: 4px;
+        }
+
+        /* Footer */
+        .store-footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px 14px;
+            font-size: 13px;
+            margin-top: 12px;
+        }
+
+        .store-footer p {
+            margin: 3px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="home" class="store-header">
+        <h1>CAMPUS GENERAL STORE</h1>
+        <p class="tagline">Everything You Need, All in One Place!</p>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about-us">About Us</a>
+        </nav>
+    </header>
+
+    <main class="page-wrapper">
+
+        <section class="info-section">
+            <h2>Welcome to Campus General Store</h2>
+            <p>
+                Campus General Store is right by the college so you can pick up daily notebooks,
+                stationery, snacks, and study items quickly between classes without heading far out.
+            </p>
+        </section>
+
+        <section id="products" class="products-section">
+            <h2>Our Featured Products</h2>
+
+            <!-- Row 1: Notebook & Pen Pack -->
+            <div class="card-row">
+                <article class="product-card">
+                    <img src="D:\html images\nb.webp" alt="Notebook" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-title">Notebook</h3>
+                        <span class="product-price">&#8377;80</span>
+                        <p class="product-desc">Suitable for everyday college notes.</p>
+                        <a href="#products" class="view-btn">View Product</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="D:\html images\penpack.webp" alt="Pen Pack" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-title">Pen Pack</h3>
+                        <span class="product-price">&#8377;50</span>
+                        <p class="product-desc">Pack of 5 ballpoint pens.</p>
+                        <a href="#products" class="view-btn">View Product</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Row 2: Backpack & Water Bottle -->
+            <div class="card-row">
+                <article class="product-card">
+                    <img src="D:\html images\bag.webp" alt="Backpack" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-title">Backpack</h3>
+                        <span class="product-price">&#8377;799</span>
+                        <p class="product-desc">A practical bag for everyday college use.</p>
+                        <a href="#products" class="view-btn">View Product</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="D:\html images\bottle.webp" alt="Water Bottle" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-title">Water Bottle</h3>
+                        <span class="product-price">&#8377;299</span>
+                        <p class="product-desc">A reusable water bottle.</p>
+                        <a href="#products" class="view-btn">View Product</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Row 3: Snack Pack & Calculator -->
+            <div class="card-row">
+                <article class="product-card">
+                    <img src="D:\html images\snack.webp" alt="Snack Pack" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-title">Snack Pack</h3>
+                        <span class="product-price">&#8377;40</span>
+                        <p class="product-desc">Packaged snacks for quick refreshments.</p>
+                        <a href="#products" class="view-btn">View Product</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="D:\html images\calculator.webp" alt="Calculator" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-title">Calculator</h3>
+                        <span class="product-price">&#8377;399</span>
+                        <p class="product-desc">A useful academic essential.</p>
+                        <a href="#products" class="view-btn">View Product</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="about-us" class="info-section">
+            <h2>Why Shop With Us?</h2>
+            <ul class="reasons-list">
+                <li><strong>Affordable Prices:</strong> Student-friendly rates on daily supplies.</li>
+                <li><strong>Everyday Student Essentials:</strong> Stationery, bags, bottles, and quick snacks stocked regularly.</li>
+                <li><strong>Convenient Shopping:</strong> Easy to grab what you need near campus between classes.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="store-footer">
+        <p><strong>CAMPUS GENERAL STORE</strong> — Everything You Need, All in One Place!</p>
+        <p>Thanks for stopping by! Contact: [Add Store Phone / Email / Location Here]</p>
+    </footer>
+
+</body>
+</html>

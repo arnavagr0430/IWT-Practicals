@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAMPUS CAFÉ</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+            line-height: 1.4;
+            color: sienna;
+            background-color: cornsilk;
+            margin: 0;
+        }
+
+        .cafe-header {
+            background-color: saddlebrown;
+            color: white;
+            text-align: center;
+            padding: 12px 16px;
+        }
+
+        .cafe-header h1 {
+            margin: 0 0 3px 0;
+            font-size: 1.6rem;
+        }
+
+        .tagline {
+            margin: 0 0 8px 0;
+            font-size: 0.9rem;
+            color: cornsilk;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 8px;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .page-wrap {
+            width: 94%;
+            margin: 12px auto;
+        }
+
+        .sec-box {
+            background-color: white;
+            border: 1px solid peru;
+            padding: 12px 14px;
+            margin-bottom: 12px;
+        }
+
+        .sec-box h2 {
+            margin: 0 0 6px 0;
+            font-size: 1.2rem;
+            color: saddlebrown;
+        }
+
+        .sec-box p {
+            margin: 0;
+        }
+
+        .menu-row {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        .food-card {
+            flex-basis: 31%;
+            flex-grow: 1;
+            background-color: linen;
+            border: 1px solid saddlebrown;
+            padding: 8px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .food-img {
+            width: 100%;
+            height: 85px;
+            border: 1px solid peru;
+            background-color: white;
+            margin-bottom: 6px;
+        }
+
+        .food-card h3 {
+            margin: 0 0 3px 0;
+            font-size: 1rem;
+            color: saddlebrown;
+        }
+
+        .price {
+            display: inline-block;
+            font-weight: bold;
+            font-size: 0.85rem;
+            margin-bottom: 4px;
+        }
+
+        .desc {
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+        }
+
+        .order-btn {
+            display: inline-block;
+            align-self: flex-start;
+            background-color: saddlebrown;
+            color: white;
+            text-decoration: none;
+            font-size: 0.8rem;
+            padding: 4px 10px;
+        }
+
+        .order-btn:hover {
+            background-color: peru;
+        }
+
+        .cafe-footer {
+            background-color: saddlebrown;
+            color: white;
+            text-align: center;
+            padding: 10px 14px;
+            font-size: 0.85rem;
+        }
+
+        .cafe-footer p {
+            margin: 0;
+        }
+
+        @media (max-width: 850px) {
+            .food-card {
+                flex-basis: 47%;
+            }
+        }
+
+        @media (max-width: 550px) {
+            .food-card {
+                flex-basis: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="home" class="cafe-header">
+        <h1>CAMPUS CAFÉ</h1>
+        <p class="tagline">Fresh Food at Affordable Prices</p>
+        <nav class="nav-links">
+            <a href="#home">Home</a> |
+            <a href="#menu">Menu</a> |
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main class="page-wrap">
+
+        <section class="sec-box">
+            <h2>Welcome to Campus Café</h2>
+            <p>
+                Campus Café offers tasty and affordable snacks and beverages for students. It is a convenient
+                place to enjoy a quick meal or refreshing drink between classes.
+            </p>
+        </section>
+
+        <section id="menu" class="sec-box">
+            <h2>Our Food Menu</h2>
+
+            <div class="menu-row">
+                <article class="food-card">
+                    <div>
+                        <img src="D:\html images\vegburger.webp" alt="Veg Burger" class="food-img">
+                        <h3>Veg Burger</h3>
+                        <span class="price">&#8377;99</span>
+                        <p class="desc">A vegetable burger served with fresh toppings and sauces.</p>
+                    </div>
+                    <a href="#menu" class="order-btn">Order Now</a>
+                </article>
+
+                <article class="food-card">
+                    <div>
+                        <img src="D:\html images\sandwich.webp" alt="Cheese Sandwich" class="food-img">
+                        <h3>Cheese Sandwich</h3>
+                        <span class="price">&#8377;79</span>
+                        <p class="desc">A grilled sandwich filled with cheese and vegetables.</p>
+                    </div>
+                    <a href="#menu" class="order-btn">Order Now</a>
+                </article>
+
+                <article class="food-card">
+                    <div>
+                        <img src="D:\html images\fries.webp" alt="French Fries" class="food-img">
+                        <h3>French Fries</h3>
+                        <span class="price">&#8377;69</span>
+                        <p class="desc">Crispy potato fries served as a quick snack.</p>
+                    </div>
+                    <a href="#menu" class="order-btn">Order Now</a>
+                </article>
+
+                <article class="food-card">
+                    <div>
+                        <img src="D:\html images\pizza.webp" alt="Pizza Slice" class="food-img">
+                        <h3>Pizza Slice</h3>
+                        <span class="price">&#8377;89</span>
+                        <p class="desc">A pizza slice topped with cheese and vegetables.</p>
+                    </div>
+                    <a href="#menu" class="order-btn">Order Now</a>
+                </article>
+
+                <article class="food-card">
+                    <div>
+                        <img src="D:\html images\coffee.jpg" alt="Cold Coffee" class="food-img">
+                        <h3>Cold Coffee</h3>
+                        <span class="price">&#8377;89</span>
+                        <p class="desc">A chilled coffee drink for a refreshing break.</p>
+                    </div>
+                    <a href="#menu" class="order-btn">Order Now</a>
+                </article>
+
+                <article class="food-card">
+                    <div>
+                        <img src="D:\html images\milkshake.webp" alt="Chocolate Milkshake" class="food-img">
+                        <h3>Chocolate Milkshake</h3>
+                        <span class="price">&#8377;99</span>
+                        <p class="desc">A sweet chocolate-flavoured drink served cold.</p>
+                    </div>
+                    <a href="#menu" class="order-btn">Order Now</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="sec-box">
+            <h2>About Our Café</h2>
+            <p>
+                Campus Café provides affordable food options in a comfortable environment for students. It
+                offers a variety of snacks and drinks for everyday college breaks.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="cafe-footer">
+        <p>&copy; 2026 Campus Café. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

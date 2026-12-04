@@ -1,0 +1,142 @@
+/* External CSS for Practical 11 */
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: darkslategray;
+    background-color: cornsilk;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: navy;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 1.7rem;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-size: 1.25rem;
+    border-bottom: 1px solid lightgray;
+    padding-bottom: 4px;
+}
+
+h3 {
+    font-size: 1.05rem;
+}
+
+#header-box {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 16px;
+}
+
+#header-box h1 {
+    color: white;
+}
+
+.tagline {
+    font-style: italic;
+    font-size: 1.05rem;
+    margin: 4px 0 8px 0;
+}
+
+.menu {
+    background-color: steelblue;
+    text-align: center;
+    padding: 8px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+.container {
+    width: 94%;
+    margin: 14px auto;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid lightgray;
+    padding: 14px;
+    margin-bottom: 14px;
+}
+
+.card p {
+    margin: 6px 0;
+}
+
+.two-col {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.col-box {
+    width: 50%;
+    vertical-align: top;
+    padding: 4px 12px 4px 0;
+}
+
+.course-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+.course-table th,
+.course-table td {
+    border: 1px solid gray;
+    padding: 8px;
+    text-align: left;
+}
+
+.course-table th {
+    background-color: lavender;
+    color: navy;
+}
+
+.quote-line {
+    font-style: italic;
+    font-size: 1.05em;
+    color: steelblue;
+}
+
+.underline-text {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.wide-text {
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+#page-footer {
+    background-color: lightgray;
+    color: darkslategray;
+    text-align: center;
+    padding: 10px;
+    margin-top: 14px;
+    font-size: 0.9rem;
+}
+
+#page-footer a {
+    color: navy;
+    font-weight: bold;
+    text-decoration: none;
+}
