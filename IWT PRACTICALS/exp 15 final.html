@@ -8,8 +8,6 @@
         * {
             box-sizing: border-box;
         }
-
-        /* Root font size for rem units */
         html {
             font-size: 16px;
         }
@@ -24,7 +22,6 @@
             padding: 0;
         }
 
-        /* Solid dark-blue header using viewport height and width */
         .site-header {
             background-color: navy;
             color: white;
@@ -53,7 +50,6 @@
             font-size: 0.95rem;
         }
 
-        /* Main container using relative % and vh spacing */
         .page-container {
             width: 94%;
             margin: 2vh auto;
@@ -79,7 +75,6 @@
             font-size: 0.95rem;
         }
 
-        /* Desktop default: 4 cards across using Flexbox */
         .news-grid {
             display: flex;
             flex-wrap: wrap;
@@ -144,14 +139,12 @@
             margin: 0.2rem 0;
         }
 
-        /* TABLET BREAKPOINT (up to 900px): 2 cards per row */
         @media (max-width: 900px) {
             .news-card {
                 flex-basis: 47%;
             }
         }
 
-        /* MOBILE BREAKPOINT (up to 600px): 1 card per row */
         @media (max-width: 600px) {
             html {
                 font-size: 15px;
