@@ -45,14 +45,12 @@
             padding: 2px 4px;
         }
 
-        /* Pseudo-class :hover changes link color on mouse hover */
         .nav-links a:hover,
         .resource-links a:hover {
             color: steelblue;
             text-decoration: underline;
         }
 
-        /* Pseudo-class :active shows a visual change while clicking */
         .nav-links a:active,
         .resource-links a:active {
             color: gold;
@@ -80,14 +78,12 @@
             margin: 0;
         }
 
-        /* Pseudo-element ::before before Important Notices heading */
         .notices-heading::before {
             content: "[!] ";
             color: steelblue;
             font-weight: bold;
         }
 
-        /* Pseudo-element ::after after Campus Facilities heading */
         .facilities-heading::after {
             content: " —";
             color: steelblue;
@@ -105,13 +101,10 @@
             margin-bottom: 0;
         }
 
-        /* Pseudo-class :first-child styles the first notice box */
         .notice-card:first-child {
             border-left: 4px solid navy;
             background-color: white;
         }
-
-        /* Pseudo-class :nth-child(even) alternates notice box background */
         .notice-card:nth-child(even) {
             background-color: gainsboro;
         }
@@ -126,7 +119,6 @@
             font-size: 13px;
         }
 
-        /* Campus Facilities in a simple row across full width */
         .facility-row {
             display: flex;
             flex-wrap: wrap;
@@ -141,7 +133,6 @@
             padding: 10px 12px;
         }
 
-        /* Pseudo-class :nth-child(even) gives alternating facility card a light tone */
         .facility-card:nth-child(even) {
             background-color: gainsboro;
         }
