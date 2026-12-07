@@ -47,6 +47,3 @@ CONCLUSION:
   CSS pseudo-classes and ::before/::after pseudo-elements were
   successfully implemented to enhance interactivity and decoration.
 
-NOTES:
-  All styling and generated content are self-contained inside
-  exp 16 final.html.
