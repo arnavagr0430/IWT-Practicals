@@ -50,7 +50,3 @@ EXPECTED OUTPUT:
 CONCLUSION:
   HTML5 client-side validation was successfully implemented on the student
   registration form, improving data integrity and user feedback.
-
-NOTES:
-  Referenced local images not included in archive: D:\html images\
-  Screenshot 2026-10-16 005647.png, gradcap.webp, phone-icon.jpg.
