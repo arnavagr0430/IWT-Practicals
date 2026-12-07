@@ -56,6 +56,3 @@ CONCLUSION:
   The student online registration form was successfully built using all
   standard HTML5 form controls and verified in the browser.
 
-NOTES:
-  Referenced local images not included in archive: D:\html images\
-  Screenshot 2026-10-16 005647.png, gradcap.webp, phone-icon.jpg.
