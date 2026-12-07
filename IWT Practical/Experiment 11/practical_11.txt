@@ -54,6 +54,4 @@ CONCLUSION:
   Inline, internal, and external CSS were successfully implemented to
   demonstrate selectors, colors, units, typography, and cascade order.
 
-NOTES:
-  Both exp 11 final.html and style11.css must reside in the same folder
-  for the external stylesheet link to load.
+
