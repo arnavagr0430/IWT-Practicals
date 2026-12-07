@@ -1,0 +1,61 @@
+EXPERIMENT NO. 05
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : College Event Webpage with HTML5 Images, Audio, and Video
+SOURCE FILES : exp 5 final.html
+
+AIM:
+  Create a college event webpage incorporating images, audio, and video
+  using appropriate HTML5 elements and attributes.
+
+THEORY:
+  HTML5 provides native multimedia support without requiring external
+  plugins:
+  - <img>: Embeds raster/vector images using src, alt (descriptive fallback
+    text), width, and height.
+  - <audio>: Embeds sound files with attributes such as controls (play/pause
+    UI), autoplay, loop, and muted, paired with <source src="..." type="...">
+    for browser compatibility.
+  - <video>: Embeds video clips with controls, width, height, poster, and
+    <source> elements for formats like MP4.
+
+  Combining multimedia elements with semantic layout tags (<header>,
+  <nav>, <main>, <section>, <aside>, <footer>) and schedules (<table>)
+  creates engaging event pages.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  <img>, <audio>, <video>, <source>, controls, <header>, <nav>, <main>,
+  <section>, <aside>, <footer>, <table>, <caption>, <thead>, <tbody>,
+  <th>, <tr>, <td>, <ul>, <li>, <a>, <strong>
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 5 final.html) showcases 'Diwali Celebration:
+  Deepmahotsav 2026' at Chitkara University.
+  - Images: Incorporates 5 event images (diya, cultural, rangoli, DJ, and
+    event banner) with descriptive alt attributes.
+  - Audio: Embeds festive audio tracks using <audio controls> and <source>
+    (crackers.mp3).
+  - Video: Embeds the 'Diwali Fest Video Teaser' using <video controls>
+    and <source> (celebration.mp4).
+  - Event Details: Includes 'Event Highlights & Competitions', an 'Event
+    Schedule' table with <caption>, <thead>, <tbody>, and an <aside> for
+    'Important Event Guidelines & Safety Rules'.
+
+  Procedure:
+  1. Design the event header, navigation bar, and overview sections.
+  2. Add event photos using <img> with src and alt attributes.
+  3. Embed <audio> and <video> players with controls and <source> tags.
+  4. Verify playback controls and image rendering in the browser.
+
+EXPECTED OUTPUT:
+  - An interactive college fest webpage displaying event photos, schedule
+    table, safety guidelines, and playable HTML5 audio and video controls.
+
+CONCLUSION:
+  The college event webpage was successfully created with HTML5 image,
+  audio, and video elements and verified in the browser.
+
+NOTES:
+  Referenced local media files not included in archive: diya.webp,
+  cultural.jpg, rangoli.webp, DJ.jpg, Screenshot 2026-10-15 110724.png,
+  crackers.mp3, and celebration.mp4 (in D:\html images\).

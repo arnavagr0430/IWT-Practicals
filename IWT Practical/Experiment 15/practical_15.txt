@@ -1,0 +1,56 @@
+EXPERIMENT NO. 15
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Responsive News Portal Using Viewport Units and Media Queries
+SOURCE FILES : exp 15 final.html
+
+AIM:
+  A news portal needs to work across mobile phones, tablets, and
+  desktops. Create a responsive webpage using viewport units, relative
+  units, breakpoints, and media queries.
+
+THEORY:
+  Responsive Web Design ensures a single codebase adapts cleanly to any
+  screen size:
+  - Viewport Meta Tag: <meta name="viewport" content="width=device-width,
+    initial-scale=1.0"> prevents mobile browsers from zooming out.
+  - Relative & Viewport Units: rem (relative to root html font-size),
+    % (relative to parent), and vw/vh (viewport width/height) scale
+    typography and containers fluidly.
+  - Media Queries & Breakpoints (@media (max-width: ...)): Apply custom
+    CSS rules at specific screen widths (desktop, tablet, mobile).
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  <meta name="viewport">, html { font-size: 16px }, rem, %, vw,
+  @media (max-width: 900px), @media (max-width: 600px), .news-grid,
+  flex-basis, flex-wrap
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 15 final.html) implements 'CAMPUS NEWS', a responsive
+  news portal featuring 4 articles: 'Artificial Intelligence in Education',
+  'Latest Technology Trends', 'College Fest Announced', and 'Importance
+  of Online Learning'.
+  - Relative Units: Root html font-size (16px) enables consistent rem
+    typography and percentage-based grid sizing.
+  - Breakpoints: Desktop shows 4 columns (flex-basis: 23.5%); at
+    max-width: 900px (tablet) cards switch to 47% (2 columns); at
+    max-width: 600px (mobile) cards stack at 100% (1 column).
+
+  Procedure:
+  1. Include the viewport meta tag and set root font-size for rem units.
+  2. Build the .news-grid layout with flexible card widths.
+  3. Add tablet (900px) and mobile (600px) media queries and test via
+     DevTools Device Toolbar.
+
+EXPECTED OUTPUT:
+  - A responsive Campus News portal adapting seamlessly across desktop
+    (4-column), tablet (2-column), and mobile (1-column) layouts.
+
+CONCLUSION:
+  The responsive news portal was successfully built using relative units,
+  viewport scaling, breakpoints, and CSS media queries.
+
+NOTES:
+  Referenced local images not included in archive: ai in education.webp,
+  tech trends.webp, cllg fest1.webp, online learning.webp
+  (in D:\html images\).

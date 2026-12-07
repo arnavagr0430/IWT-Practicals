@@ -1,0 +1,52 @@
+EXPERIMENT NO. 16
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : CSS Pseudo-Classes and Pseudo-Elements (::before and ::after)
+SOURCE FILES : exp 16 final.html
+
+AIM:
+  Develop any webpage with pseudo-classes and pseudo-elements. Use
+  pseudo-elements ::before and ::after to insert decorative or
+  functional content without modifying HTML.
+
+THEORY:
+  CSS pseudo-classes and pseudo-elements target element states and
+  virtual sub-parts without altering HTML markup:
+  - Pseudo-classes (:hover, :active, :focus, :nth-child(even)): Style
+    elements dynamically based on user interaction or DOM position.
+  - Pseudo-elements (::before, ::after): Insert generated decorative or
+    functional content (using the content: "..." property) before or
+    after an element's actual content.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  :hover, :active, :nth-child(even), ::before, ::after, content,
+  .resource-links, .section-box
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 16 final.html) builds 'STUDENT CORNER' with sections for
+  'Important Notices' (Examination Updates, Library Timings, Assignment
+  Submission), 'Campus Facilities' (Library, Computer Lab, Sports
+  Facilities), and 'Useful Resources'.
+  - Pseudo-classes: Uses :hover and :active on navigation and
+    .resource-links anchors for interactive feedback, plus
+    :nth-child(even) for alternating row/item styling.
+  - Pseudo-elements: Uses ::before and ::after to inject decorative
+    markers/badges and visual accents without adding extra HTML tags.
+
+  Procedure:
+  1. Structure the Student Corner sections and resource links.
+  2. Add :hover, :active, and :nth-child(even) pseudo-class rules.
+  3. Add ::before and ::after rules with the content property.
+  4. Test hover/active interactions and inspect pseudo-elements in DevTools.
+
+EXPECTED OUTPUT:
+  - A styled Student Corner webpage showing interactive link states,
+    alternating child styles, and CSS-generated ::before/::after content.
+
+CONCLUSION:
+  CSS pseudo-classes and ::before/::after pseudo-elements were
+  successfully implemented to enhance interactivity and decoration.
+
+NOTES:
+  All styling and generated content are self-contained inside
+  exp 16 final.html.

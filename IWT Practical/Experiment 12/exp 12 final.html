@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY STUDENT PROFILE</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        /* ELEMENT SELECTOR + INHERITANCE:
+           body sets font-family and color; child elements inherit them unless overridden */
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.45;
+            color: darkslategray;
+            background-color: whitesmoke;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ELEMENT SELECTOR */
+        h1 {
+            margin: 0 0 4px 0;
+            font-size: 1.65rem;
+        }
+
+        /* ELEMENT SELECTOR */
+        p {
+            margin: 0 0 8px 0;
+        }
+
+        /* ELEMENT SELECTOR */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 6px;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 6px 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: gainsboro;
+            color: navy;
+        }
+
+        .site-header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 12px 16px;
+        }
+
+        .tagline {
+            margin: 0 0 8px 0;
+            font-size: 0.9rem;
+            color: lightgray;
+        }
+
+        .nav-bar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 6px;
+            font-size: 0.9rem;
+        }
+
+        /* ATTRIBUTE SELECTOR: targets links with href="#contact" */
+        a[href="#contact"] {
+            text-decoration: underline;
+            color: gold;
+        }
+
+        .page-wrap {
+            width: 94%;
+            margin: 12px auto;
+        }
+
+        /* CLASS SELECTOR */
+        .profile-box {
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 12px 14px;
+            margin-bottom: 12px;
+        }
+
+        /* ID SELECTOR: higher specificity than element or class selectors */
+        #profile-heading {
+            color: gold;
+            letter-spacing: 0.5px;
+        }
+
+        /* COMBINED SELECTOR (ID + descendant): #about h2 */
+        #about h2 {
+            margin: 0 0 8px 0;
+            font-size: 1.2rem;
+            color: navy;
+        }
+
+        /* COMBINED SELECTOR (class + descendant): .profile-box h2 */
+        .profile-box h2 {
+            margin: 0 0 8px 0;
+            font-size: 1.2rem;
+            color: navy;
+        }
+
+        /* COMBINED SELECTOR (class + descendant): .profile-box p */
+        .profile-box p {
+            font-size: 0.92rem;
+        }
+
+        .avatar-img {
+            width: 85px;
+            height: 95px;
+            border: 1px solid gray;
+            float: left;
+            margin-right: 12px;
+            margin-bottom: 6px;
+        }
+
+        .two-col {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .sub-card {
+            flex-basis: 48.5%;
+            flex-grow: 1;
+            background-color: whitesmoke;
+            border: 1px solid lightgray;
+            padding: 10px 12px;
+        }
+
+        .sub-card h3 {
+            margin: 0 0 4px 0;
+            font-size: 1.05rem;
+            color: navy;
+        }
+
+        .sub-card ul {
+            margin: 6px 0 0 0;
+            padding-left: 18px;
+        }
+
+        /* SPECIFICITY DEMO:
+           Element selector 'li' sets darkslategray, class '.skill-highlight' sets steelblue,
+           and ID '#focus-skill' sets navy. ID wins over class and element because an ID
+           selector has higher specificity than a class or element selector. */
+        li {
+            color: darkslategray;
+            margin-bottom: 3px;
+        }
+
+        .skill-highlight {
+            color: steelblue;
+            font-weight: bold;
+        }
+
+        #focus-skill {
+            color: navy;
+            text-decoration: underline;
+        }
+
+        /* COMBINED SELECTOR (element + class): p.goal-text inherits font-family & color from body */
+        p.goal-text {
+            margin: 0;
+            font-style: italic;
+        }
+
+        .site-footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px 14px;
+            font-size: 0.85rem;
+        }
+
+        .site-footer p {
+            margin: 2px 0;
+        }
+
+        @media (max-width: 700px) {
+            .sub-card {
+                flex-basis: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="home" class="site-header">
+        <h1 id="profile-heading">MY STUDENT PROFILE</h1>
+        <p class="tagline">A Little Introduction About Me</p>
+        <nav class="nav-bar">
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#education">Education</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-wrap">
+
+        <section id="about" class="profile-box">
+            <h2>Profile Introduction</h2>
+            <img src="D:\html images\myimage.jpeg" alt="Arnav Agrawal" class="avatar-img">
+            <p><strong>Name:</strong> Arnav Agrawal | <strong>Course:</strong> B.Tech – Computer Science and Engineering | <strong>Year:</strong> First Year | <strong>College:</strong> Chitkara University</p>
+            <p>
+                I am a first-year computer science student at Chitkara University interested in learning
+                programming and technology. I enjoy writing clean code, understanding how webpages and
+                programs work under the hood, and building steady study habits for practical labs.
+            </p>
+        </section>
+
+        <section id="education" class="profile-box">
+            <h2>Education Details</h2>
+            <table>
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Class 10</td>
+                    <td>DPS Ranipur</td>
+                    <td>Completed</td>
+                </tr>
+                <tr>
+                    <td>Class 12</td>
+                    <td>DPS Ranipur</td>
+                    <td>Completed</td>
+                </tr>
+                <tr>
+                    <td>B.Tech CSE</td>
+                    <td>Chitkara University</td>
+                    <td>Pursuing</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="skills" class="profile-box">
+            <h2>Skills and Interests</h2>
+            <div class="two-col">
+                <article class="sub-card">
+                    <h3>Technical Skills</h3>
+                    <p>I am building core foundations in web markup, styling, programming, and computing basics.</p>
+                    <ul>
+                        <li class="skill-highlight">Basic HTML</li>
+                        <li id="focus-skill" class="skill-highlight">Basic CSS</li>
+                        <li>C Programming</li>
+                        <li>Computer Fundamentals</li>
+                    </ul>
+                </article>
+
+                <article class="sub-card">
+                    <h3>Interests</h3>
+                    <p>Outside regular classes, I enjoy exploring new ideas and staying active.</p>
+                    <ul>
+                        <li>Learning new technologies</li>
+                        <li>Programming</li>
+                        <li>Exploring computers</li>
+                        <li>Playing sports</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="profile-box">
+            <h2>Personal Goals</h2>
+            <p class="goal-text">
+                My goal is to keep improving my programming knowledge, developing practical hands-on skills
+                through regular lab work, and becoming a better computer science student each semester.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>MY STUDENT PROFILE</p>
+        <p>&copy; 2026 My Student Profile. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

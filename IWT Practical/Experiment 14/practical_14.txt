@@ -1,0 +1,54 @@
+EXPERIMENT NO. 14
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Responsive Food Menu Using CSS Flexbox
+SOURCE FILES : exp 14 final.html
+
+AIM:
+  Develop a responsive food menu or product catalogue using CSS Flexbox
+  for alignment, spacing, direction, wrapping, and sizing.
+
+THEORY:
+  CSS Flexbox (Flexible Box Layout) provides a one-dimensional layout
+  model for distributing space and aligning items inside a container:
+  - display: flex: Activates flex formatting context on a parent container.
+  - flex-direction (row / column): Controls main-axis orientation.
+  - flex-wrap: wrap: Allows cards to wrap cleanly onto new rows.
+  - flex-basis & flex-grow: Control initial card width and proportional
+    expansion.
+  - justify-content & align-items: Align items along main and cross axes.
+  Combined with media queries, Flexbox adapts column counts smoothly
+  across desktop, tablet, and mobile screens.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  display: flex, flex-direction: row, flex-direction: column,
+  flex-wrap: wrap, flex-basis, flex-grow, align-items, @media
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 14 final.html) builds the 'CAMPUS CAFÉ' responsive
+  food menu.
+  - Flex Container & Cards: Uses display: flex, flex-direction: row, and
+    flex-wrap: wrap to arrange 6 menu items (Veg Burger, Cheese Sandwich,
+    French Fries, Pizza Slice, Cold Coffee, Chocolate Milkshake).
+  - Internal Card Alignment: Each card uses flex-direction: column so
+    descriptions and prices align neatly.
+  - Responsive Sizing: Starts at flex-basis: 31% (3 columns), switches to
+    47% at max-width: 850px (2 columns), and 100% at max-width: 550px.
+
+  Procedure:
+  1. Create a flex container around the 6 menu <article> cards.
+  2. Configure flex-direction, flex-wrap, flex-basis, and flex-grow.
+  3. Add media queries for tablet and mobile breakpoints and test resizing.
+
+EXPECTED OUTPUT:
+  - A responsive Campus Café menu that reflows from 3 columns on desktop
+    to 2 columns on tablets and 1 column on mobile viewports.
+
+CONCLUSION:
+  A responsive food menu was successfully developed using CSS Flexbox
+  alignment, wrapping, direction, and sizing properties.
+
+NOTES:
+  Referenced local images not included in archive: vegburger.webp,
+  sandwich.webp, fries.webp, pizza.webp, coffee.jpg, milkshake.webp
+  (in D:\html images\).

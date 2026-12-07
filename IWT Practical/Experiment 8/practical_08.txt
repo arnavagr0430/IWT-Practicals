@@ -1,0 +1,55 @@
+EXPERIMENT NO. 08
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Online College Course Webpage with Meta Tags, Favicon, and SEO
+SOURCE FILES : exp 8 final.html
+
+AIM:
+  Prepare an online college course webpage using suitable meta tags,
+  favicon, page title, semantic elements, headings, and basic SEO
+  practices.
+
+THEORY:
+  Search Engine Optimization (SEO) and proper document metadata help search
+  engines index pages accurately and improve user experience in browsers:
+  - <title>: Sets the descriptive browser tab title and primary search
+    result headline.
+  - <meta> tags: Include charset="UTF-8", viewport for mobile scaling, and
+    descriptive metadata (description, keywords, author).
+  - Favicon (<link rel="icon" href="..." type="image/x-icon">): Displays
+    a custom icon next to the page title in browser tabs and bookmarks.
+  - Semantic HTML & Heading Hierarchy: Using <header>, <nav>, <main>,
+    <section>, <aside>, <footer>, and logical <h1> -> <h2> -> <h3> order
+    helps crawlers understand content structure.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  <meta charset="UTF-8">, <meta name="viewport">, <title>,
+  <link rel="icon">, <header>, <nav>, <main>, <section>, <aside>,
+  <footer>, <h1>, <h2>, <h3>, <table>, <ul>, <li>, <img>, <a>
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 8 final.html) presents the 'Digital Transformation &
+  Product Management - 26CSE0108' course page at Chitkara University.
+  - Head & SEO: Sets a keyword-rich <title>, UTF-8 and viewport <meta>
+    tags, and a favicon via <link rel="icon" href="D:\html images\fav.webp">.
+  - Content Structure: Uses semantic <header>, <nav>, <main>, <section>,
+    <aside>, and <footer> with clear <h1>-<h3> hierarchy covering
+    'Course Overview', 'Course Schedule & Key Deadlines' (table), 'Core
+    Course Modules' (list), and 'Important Submission Guidelines'.
+
+  Procedure:
+  1. Configure <head> with <meta> tags, descriptive <title>, and favicon.
+  2. Organize course content using semantic elements and ordered headings.
+  3. Open in a browser to verify the tab title, favicon, and layout.
+
+EXPECTED OUTPUT:
+  - An SEO-structured course webpage with a descriptive tab title, custom
+    favicon, semantic sections, schedule table, and module breakdown.
+
+CONCLUSION:
+  The online college course webpage was successfully created using meta
+  tags, a favicon, semantic elements, and SEO-friendly heading structure.
+
+NOTES:
+  Referenced local assets not included in archive: D:\html images\fav.webp,
+  OIP.webp, and courser.png.

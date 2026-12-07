@@ -1,0 +1,61 @@
+EXPERIMENT NO. 06
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Student Online Registration Portal Using HTML5 Form Controls
+SOURCE FILES : exp 6 final.html
+
+AIM:
+  A college wants to collect student information through an online
+  registration portal. Create an HTML5 form using text fields, password
+  fields, radio buttons, checkboxes, dropdown lists, text areas, and
+  buttons.
+
+THEORY:
+  HTML5 forms (<form>) collect structured user input and submit it to a
+  server or handler. Key form controls include:
+  - <fieldset> and <legend>: Group related form fields with a caption.
+  - <label>: Associates descriptive text with each input control.
+  - Text & Password Fields (<input type="text">, <input type="password">,
+    <input type="email">, <input type="tel">): Capture single-line text
+    and masked passwords.
+  - Radio Buttons (<input type="radio">): Allow selecting one mutually
+    exclusive option (e.g., gender or course type).
+  - Checkboxes (<input type="checkbox">): Allow selecting multiple options
+    (e.g., skills, hobbies, or declarations).
+  - Dropdown Lists (<select> and <option>): Provide compact choice menus.
+  - Text Areas (<textarea>): Capture multi-line text such as addresses.
+  - Buttons (<input type="submit">, <input type="reset">): Submit or
+    clear form data.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  <form>, <fieldset>, <legend>, <label>, <input> (text, password, email,
+  tel, radio, checkbox, submit, reset), <select>, <option>, <textarea>,
+  <table>, <tr>, <td>, <header>, <main>, <img>
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 6 final.html) implements the Chitkara University Student
+  Online Registration Portal.
+  - Form Layout: Uses <form> with <fieldset>, <legend>, and a clean table
+    structure to align labels and inputs.
+  - Controls Included: Text inputs (full name, roll number, guardian name),
+    password input, email and phone inputs, radio buttons, checkboxes,
+    dropdown <select> lists, a multi-line <textarea> for address, and
+    Submit / Reset buttons.
+
+  Procedure:
+  1. Create a <form> element inside <main> with <fieldset> and <legend>.
+  2. Add text, password, radio, checkbox, select dropdown, and textarea
+     controls paired with <label> tags.
+  3. Add Submit and Reset buttons and test user input in the browser.
+
+EXPECTED OUTPUT:
+  - A complete student registration form with all requested input types,
+    aligned fields, dropdown menus, and functional submit/reset buttons.
+
+CONCLUSION:
+  The student online registration form was successfully built using all
+  standard HTML5 form controls and verified in the browser.
+
+NOTES:
+  Referenced local images not included in archive: D:\html images\
+  Screenshot 2026-10-16 005647.png, gradcap.webp, phone-icon.jpg.

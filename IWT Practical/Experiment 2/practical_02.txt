@@ -1,0 +1,61 @@
+EXPERIMENT NO. 02
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Personal Profile Webpage Using Basic HTML5 Elements
+SOURCE FILES : exp 2 final.html
+
+AIM:
+  Create a basic HTML5 webpage for a personal profile demonstrating the
+  HTML5 document structure, headings, paragraphs, text formatting,
+  comments, and hyperlinks.
+
+THEORY:
+  HTML5 is the standard markup language for structuring web pages. Every
+  HTML5 document begins with <!DOCTYPE html> and contains two main parts:
+  - <head>: Holds metadata such as character encoding (<meta charset="UTF-8">)
+    and the browser tab title (<title>).
+  - <body>: Holds all visible content including headings, paragraphs, lists,
+    tables, images, and hyperlinks.
+
+  Key Concepts:
+  - Headings (<h1> to <h6>): Define hierarchical titles and improve both
+    readability and Search Engine Optimization (SEO).
+  - Paragraphs (<p>) & Line Breaks (<br>): Structure blocks of text.
+  - Text Formatting: Tags such as <b> (bold), <i> (italic), and <u>
+    (underline) highlight important words and phrases.
+  - Comments (<!-- ... -->): Document code for developers without being
+    rendered by the browser.
+  - Hyperlinks (<a href="...">): Connect users to external websites or
+    internal sections.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  <!DOCTYPE html>, <html>, <head>, <meta>, <title>, <body>, <header>,
+  <section>, <footer>, <h1>, <h2>, <p>, <b>, <i>, <u>, <br>, <hr>,
+  <img>, <ul>, <li>, <table>, <tr>, <td>, <a>, <address>, <!-- -->
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 2 final.html) builds a personal profile for Arnav Agrawal
+  with a cornsilk background and centered header banner.
+  - Header: Displays 'MY PERSONAL PROFILE' with bold/underlined formatting.
+  - Profile & About Me: Shows a profile photo, academic details at Chitkara
+    University, and a brief personal introduction.
+  - Structured Sections: Covers 'My Interests' (unordered list), 'Education'
+    (table layout), 'My Goals & Roadmap', 'Contact Information' (<address>),
+    and 'Useful Link' pointing to the Chitkara University website.
+
+  Procedure:
+  1. Set up the HTML5 boilerplate with <!DOCTYPE html> and <meta charset="UTF-8">.
+  2. Add section comments (<!-- Header Section -->) to organize the code.
+  3. Insert headings, formatted paragraphs, an image, lists, and a table.
+  4. Add an external hyperlink using <a href="..."> and test in a browser.
+
+EXPECTED OUTPUT:
+  - A structured personal profile webpage displaying formatted headings,
+    paragraphs, profile image, lists, education table, and working links.
+
+CONCLUSION:
+  A personal profile webpage was successfully created using HTML5 document
+  structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+NOTES:
+  Referenced local image not included in archive: D:\html images\myimage.jpeg.

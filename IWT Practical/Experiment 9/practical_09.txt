@@ -1,0 +1,57 @@
+EXPERIMENT NO. 09
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : College/Student Portal Webpage Applying UI/UX Principles
+SOURCE FILES : exp 9 final.html
+
+AIM:
+  Create a college/student portal webpage with a well-organized navigation
+  menu, clearly structured content sections, buttons, forms, and feedback
+  messages. Apply basic UI/UX principles to ensure that the interface is
+  intuitive, consistent, and easy to navigate.
+
+THEORY:
+  Good UI/UX (User Interface / User Experience) design makes web portals
+  predictable, scannable, and effortless to use:
+  - Clear Visual Hierarchy: Distinguishing headers, dashboard cards,
+    highlighted notices (<mark>), and primary actions.
+  - Consistent Navigation: A top <nav> bar linking directly to portal
+    modules reduces cognitive load.
+  - Structured Grouping: Using <section>, <fieldset>, <legend>, and tables
+    keeps dense student data (courses, attendance, gate pass form) tidy.
+  - Actionable Controls & Feedback: Clear buttons and status/guideline
+    messages inform users of requirements and outcomes.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  <header>, <nav>, <main>, <section>, <footer>, <form>, <fieldset>,
+  <legend>, <label>, <input>, <select>, <textarea>, <table>, <th>, <td>,
+  <mark>, <ul>, <li>, <img>, <a>
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 9 final.html) builds the 'Chitkara Student Portal -
+  Apply Gate Pass' (Online Student ERP & Hostel Portal).
+  - Dashboard & Navigation: Features a consistent header, <nav> menu, and
+    'Dashboard & Important Announcements' with <mark> highlights.
+  - Academic & Profile Sections: Displays 'Current Semester Courses &
+    Attendance' (table), 'Upcoming Campus Events & Activities', and
+    'Student Personal Profile' with photo.
+  - Hostel Gate Pass Module: Provides 'Hostel Gate Pass Guidelines &
+    Outing Protocol', an interactive 'Hostel Outing Portal - Apply Gate
+    Pass' form, and 'ERP Portal Support & Emergency Contacts'.
+
+  Procedure:
+  1. Design a consistent header and <nav> bar for portal sections.
+  2. Group announcements, attendance table, profile, and outing guidelines.
+  3. Build the gate pass application form with clear labels and buttons.
+  4. Verify navigation flow and visual clarity in the browser.
+
+EXPECTED OUTPUT:
+  - An intuitive, well-structured student ERP and hostel gate pass portal
+    with clear navigation, attendance table, guidelines, and interactive form.
+
+CONCLUSION:
+  A user-friendly student portal webpage was successfully created by
+  applying UI/UX principles of consistency, hierarchy, and clarity.
+
+NOTES:
+  Referenced local image not included in archive: D:\html images\myimage.jpeg.

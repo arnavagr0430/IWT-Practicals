@@ -1,0 +1,57 @@
+EXPERIMENT NO. 10
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Accessibility Improvements for the College/Student Webpage
+SOURCE FILES : exp 10 final.html
+
+AIM:
+  Improve the college/student webpage by implementing semantic HTML
+  elements, meaningful labels, alternative text for images, accessible
+  form controls, keyboard-friendly navigation, and appropriate
+  accessibility features to make the webpage usable by a wider range of
+  users.
+
+THEORY:
+  Web accessibility (WCAG) ensures websites are usable by people with
+  visual, auditory, motor, or cognitive disabilities:
+  - Semantic Landmarks: <header>, <nav>, <main>, <section>, <footer> help
+    assistive technologies navigate page regions.
+  - ARIA Attributes: aria-label (e.g., aria-label="Main Navigation") and
+    aria-required="true" provide extra context for screen readers.
+  - Accessible Forms & Tables: Explicit <label for="id"> bindings, plus
+    <caption>, <thead>, and <tbody> in data tables.
+  - Alternative Text: Meaningful alt descriptions on <img> elements.
+  - Keyboard Navigation: tabindex="0" enables keyboard focus traversal.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  aria-label, aria-required, tabindex="0", <label for>, alt, <caption>,
+  <thead>, <tbody>, <header>, <nav>, <main>, <section>, <footer>,
+  <fieldset>, <legend>
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 10 final.html) upgrades the Practical 9 Student ERP &
+  Hostel Portal for full accessibility.
+  - Navigation & Focus: Adds aria-label="Main Navigation" on <nav> and
+    tabindex="0" on key interactive/focusable elements.
+  - Images & Tables: Uses descriptive alt text ('Passport size photograph
+    of Arnav Agrawal') and adds <caption>, <thead>, and <tbody> to tables.
+  - Accessible Form Controls: Connects labels via for="passtype",
+    for="exitdate", for="returndate", for="emergency" with
+    aria-required="true" on mandatory inputs.
+
+  Procedure:
+  1. Open the portal from Practical 9 and audit images, forms, and tables.
+  2. Add <label for="..."> and aria-required="true" to form controls.
+  3. Add aria-label, tabindex="0", alt text, and table <caption>/<thead>.
+  4. Test full keyboard navigation using the Tab key in the browser.
+
+EXPECTED OUTPUT:
+  - An accessible student portal operable via keyboard and screen readers,
+    with properly labeled controls, semantic tables, and alt descriptions.
+
+CONCLUSION:
+  Accessibility enhancements were successfully applied to the student
+  portal, making it usable across assistive technologies and keyboards.
+
+NOTES:
+  Referenced local image not included in archive: D:\html images\myimage.jpeg.

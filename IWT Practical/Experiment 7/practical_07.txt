@@ -1,0 +1,56 @@
+EXPERIMENT NO. 07
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : HTML5 Form Validation for Student Registration Portal
+SOURCE FILES : exp 7 final.html
+
+AIM:
+  Enhance the student registration form by implementing HTML5 validation
+  using required, pattern, min, max, minlength, maxlength, email, and
+  other appropriate attributes.
+
+THEORY:
+  HTML5 built-in client-side validation prevents incomplete or malformed
+  data from being submitted before any JavaScript or server processing:
+  - required: Ensures a field cannot be left blank.
+  - type="email" / type="tel": Validates email syntax and telephone input.
+  - pattern="regex": Enforces a regular expression (e.g., [0-9]{10} for a
+    10-digit mobile number).
+  - minlength / maxlength: Restricts minimum and maximum character length
+    (e.g., minlength="6" for passwords, maxlength="10" for phone numbers).
+  - min / max: Sets numeric or date range boundaries.
+  - placeholder: Displays example input hints inside empty fields.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  required, pattern="[0-9]{10}", minlength="6", maxlength="10",
+  type="email", type="password", type="tel", placeholder, <form>,
+  <fieldset>, <legend>, <input>, <select>, <textarea>
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 7 final.html) enhances the Chitkara University Student
+  Online Registration Portal from Practical 6 with native HTML5 validation.
+  - Mandatory Fields: Applies required across essential fields so empty
+    submissions are blocked by the browser.
+  - Format & Length Rules: Uses type="email" for university email validation,
+    minlength="6" for password strength, pattern="[0-9]{10}" and
+    maxlength="10" for 10-digit mobile numbers, and descriptive
+    placeholder hints (e.g., 'e.g. 2610990430', 'student@chitkara.edu.in').
+
+  Procedure:
+  1. Start with the registration form from Practical 6.
+  2. Add required, type="email", minlength, maxlength, and pattern
+     attributes to the corresponding <input> elements.
+  3. Test invalid inputs (blank fields, short passwords, invalid email,
+     non-10-digit phone numbers) and confirm browser validation prompts.
+
+EXPECTED OUTPUT:
+  - A validated registration form that displays native browser error
+    tooltips when required, pattern, length, or email rules are violated.
+
+CONCLUSION:
+  HTML5 client-side validation was successfully implemented on the student
+  registration form, improving data integrity and user feedback.
+
+NOTES:
+  Referenced local images not included in archive: D:\html images\
+  Screenshot 2026-10-16 005647.png, gradcap.webp, phone-icon.jpg.

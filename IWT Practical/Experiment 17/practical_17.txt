@@ -1,0 +1,52 @@
+EXPERIMENT NO. 17
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : CSS Transforms, Transitions, and Keyframe Animations
+SOURCE FILES : exp 17 final.html
+
+AIM:
+  Develop a website by applying CSS transforms, transitions, and keyframe
+  animations to images, buttons, cards, and other interface elements.
+
+THEORY:
+  CSS motion properties create smooth, hardware-accelerated visual
+  feedback without JavaScript:
+  - Transforms (transform: scale(), translateY(), rotate()): Reposition,
+    resize, or rotate elements in 2D/3D space.
+  - Transitions (transition: property duration timing-function): Animate
+    property changes smoothly between states (such as :hover).
+  - Keyframe Animations (@keyframes name { 0% ... 50% ... 100% } paired
+    with animation): Define continuous or multi-step motion sequences.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  @keyframes gentle-float, animation, transition, transform,
+  translateY(), rotate(), scale(1.02), :hover, .trip-badge
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 17 final.html) builds 'TRAVEL WORLD' featuring four
+  destination cards: Manali, Jaipur, Goa, and Shimla.
+  - Keyframe Animation: Defines @keyframes gentle-float combining
+    translateY() and rotate(-2deg / 2deg), applied to .trip-badge with
+    animation: gentle-float 3s ease-in-out infinite.
+  - Transitions & Transforms: Navigation links use transition: color
+    0.25s ease on :hover, and destination cards use transition:
+    transform 0.3s ease, border-color 0.3s ease with transform:
+    scale(1.02) on hover.
+
+  Procedure:
+  1. Build the Travel World header, badge, navigation, and destination cards.
+  2. Define @keyframes gentle-float and attach it to .trip-badge.
+  3. Add hover transitions and scale/color transforms to links and cards.
+  4. Verify smooth animations and hover effects in the browser.
+
+EXPECTED OUTPUT:
+  - A dynamic Travel World webpage with a continuously floating badge,
+    smooth link color transitions, and card zoom effects on hover.
+
+CONCLUSION:
+  CSS transforms, transitions, and keyframe animations were successfully
+  applied to badges, links, and destination cards.
+
+NOTES:
+  Referenced local images not included in archive: manali.webp,
+  jaipur.webp, goa.webp, shimla.webp (in D:\html images\).

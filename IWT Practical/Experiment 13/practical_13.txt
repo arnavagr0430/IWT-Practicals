@@ -1,0 +1,53 @@
+EXPERIMENT NO. 13
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Product/Service Card Layout Using CSS Box Model and Box-Sizing
+SOURCE FILES : exp 13 final.html
+
+AIM:
+  Design a product/service card layout using margins, padding, borders,
+  backgrounds, width, height, and the CSS box-sizing property.
+
+THEORY:
+  Every HTML element is rendered as a rectangular box consisting of four
+  layers: Content, Padding, Border, and Margin.
+  - width / height: Define content or box dimensions.
+  - padding: Inner space between content and border.
+  - border: Visible frame around padding and content.
+  - margin: Outer space separating adjacent cards.
+  - background-color: Fills content and padding areas.
+  - box-sizing: border-box: Includes padding and border inside the
+    declared width and height, preventing cards from overflowing their
+    containers.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  box-sizing: border-box, margin, padding, border, background-color,
+  width, height, .store-header, .products-section, display: flex
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 13 final.html) designs a 'CAMPUS GENERAL STORE' product
+  catalogue.
+  - Universal Box-Sizing: Applies * { box-sizing: border-box; } so card
+    widths stay predictable.
+  - Product Cards: Displays 6 featured product cards (Notebook, Pen Pack,
+    Backpack, Water Bottle, Snack Pack, Calculator) with uniform borders,
+    internal padding, outer margins, backgrounds, and product images.
+  - Additional Sections: Includes 'Welcome to Campus General Store' and
+    'Why Shop With Us?'.
+
+  Procedure:
+  1. Reset box-sizing to border-box globally.
+  2. Build product card <article> blocks with image, title, and details.
+  3. Style cards with width, height, padding, border, margin, and fill.
+
+EXPECTED OUTPUT:
+  - A clean, aligned grid of 6 Campus General Store product cards with
+    consistent dimensions and spacing.
+
+CONCLUSION:
+  A product card layout was successfully designed using CSS box-model
+  properties and box-sizing: border-box.
+
+NOTES:
+  Referenced local images not included in archive: nb.webp, penpack.webp,
+  bag.webp, bottle.webp, snack.webp, calculator.webp (in D:\html images\).

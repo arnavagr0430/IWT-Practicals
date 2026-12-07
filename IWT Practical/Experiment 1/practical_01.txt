@@ -1,0 +1,66 @@
+EXPERIMENT NO. 01
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Client-Server Architecture and Observing HTTP Requests & Responses
+SOURCE FILES : exp 1 final.docx
+
+AIM:
+  Explain Client-Server Architecture and observe HTTP Requests and
+  Responses using Browser Developer Tools.
+
+THEORY:
+  Client-server architecture is a distributed computing model where tasks and
+  workloads are divided between service requesters (clients) and service
+  providers (servers) over a network:
+  - Client: The user-facing device or application (such as a web browser or
+    mobile app) that initiates requests and renders the returned output.
+  - Server: A centralized system that listens on specific network ports
+    (Port 80 for HTTP, Port 443 for HTTPS), processes requests, interacts with
+    databases, and sends back responses.
+  - Network, DNS & TCP/IP: DNS translates human-readable domain names into
+    numeric IP addresses, while TCP/IP ensures reliable, ordered packet
+    delivery between client and server.
+  - Middleware & Database: Middleware handles authentication, logging, and
+    security, while the database stores and manages application data.
+
+  Architectural Tiers:
+  - 1-Tier (Monolithic): UI, logic, and data reside on one machine.
+  - 2-Tier: Split into Client (UI) and Server (Logic + Database).
+  - 3-Tier: Introduces a dedicated Application Server between Client and
+    Database (industry standard for modern web applications).
+  - N-Tier: Adds caching, load balancing, and API gateway layers.
+
+  HTTP (HyperText Transfer Protocol) defines request methods mapped to CRUD
+  operations (GET, POST, PUT/PATCH, DELETE) and standard response status
+  codes (200 OK, 404 Not Found, 500 Internal Server Error).
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  HTTP/HTTPS, DNS, TCP/IP, Ports (80, 443), Request Methods (GET, POST,
+  PUT, DELETE), Status Codes (200, 404, 500), Browser DevTools (Network Tab)
+
+EXPLANATION & PROCEDURE:
+  The practical document (exp 1 final.docx) covers the theoretical model
+  of Client-Server communication, architectural tiers (1-tier to N-tier),
+  HTTP-to-CRUD mapping, and hands-on inspection using Browser DevTools.
+
+  Procedure:
+  1. Open a web browser (Chrome or Edge) and navigate to a live webpage.
+  2. Press F12 (or right-click -> Inspect) to open Developer Tools.
+  3. Switch to the Network tab in the Developer Tools panel.
+  4. Refresh the page (F5) to capture active HTTP requests and responses.
+  5. Select individual resource entries (HTML, CSS, images, scripts) to
+     inspect Request Headers (URL, Method, User-Agent) and Response Headers
+     along with HTTP status codes (200 OK, 404 Not Found, 500 Error).
+
+EXPECTED OUTPUT:
+  - Live capture of HTTP/HTTPS requests and responses in the Network tab,
+    showing request methods, headers, response status codes, and load times.
+
+CONCLUSION:
+  The Client-Server architecture model and HTTP request-response cycle
+  were studied and verified by inspecting live network traffic through
+  Browser Developer Tools.
+
+NOTES:
+  Source file is a Word document (exp 1 final.docx) containing 1 table and
+  3 embedded diagrams/screenshots.

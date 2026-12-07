@@ -1,0 +1,55 @@
+EXPERIMENT NO. 12
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : CSS Selectors, Specificity, and Inheritance in a Student Profile
+SOURCE FILES : exp 12 final.html
+
+AIM:
+  Create a student profile webpage demonstrating element, class, ID,
+  attribute, and combined selectors along with specificity, and
+  inheritance.
+
+THEORY:
+  CSS determines which rule applies to an element using selectors,
+  specificity, and inheritance:
+  - Element Selectors (body, h1, p, table): Target all tags of a type.
+  - Class Selectors (.site-header, .tagline): Reusable across elements.
+  - ID Selectors (#goals, etc.): Target a unique element with high weight.
+  - Attribute Selectors (a[href="#contact"]): Match elements by attribute.
+  - Combined Selectors (.nav-bar a, th, td): Descendant and grouped rules.
+  - Specificity Hierarchy: Inline > ID > Class/Attribute/Pseudo-class >
+    Element.
+  - Inheritance: Text properties like font-family and color set on body
+    automatically flow down to child elements unless overridden.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  *, body, h1, p, table, th, td, .site-header, .nav-bar a,
+  a[href="#contact"], box-sizing: border-box, flex, @media
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 12 final.html) builds 'MY STUDENT PROFILE' with
+  explicitly commented CSS demonstrations:
+  - Inheritance: body defines font-family and color inherited by child
+    paragraphs and lists unless overridden.
+  - Selectors: Uses element selectors (h1, p, table), class selectors
+    (.site-header, .tagline, .page-wrap), descendant combinators
+    (.nav-bar a), grouped selectors (th, td), and attribute selectors
+    (a[href="#contact"]).
+  - Sections: Covers Profile Introduction, Education Details table, Skills
+    and Interests, and Personal Goals.
+
+  Procedure:
+  1. Set base inheritable styles on body.
+  2. Write element, class, ID, attribute, and combined selector rules.
+  3. Observe specificity overrides in Browser DevTools Styles inspector.
+
+EXPECTED OUTPUT:
+  - A styled student profile clearly illustrating CSS inheritance and
+    selector specificity across navigation, tables, and content cards.
+
+CONCLUSION:
+  Element, class, ID, attribute, and combined CSS selectors along with
+  specificity and inheritance were successfully demonstrated.
+
+NOTES:
+  Referenced local image not included in archive: D:\html images\myimage.jpeg.

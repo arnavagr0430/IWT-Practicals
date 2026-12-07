@@ -1,0 +1,60 @@
+EXPERIMENT NO. 03
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Department Webpage Using Semantic HTML5 Elements
+SOURCE FILES : exp 3 final.html
+
+AIM:
+  Build a department webpage using semantic HTML5 elements such as
+  <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+THEORY:
+  Semantic HTML5 elements clearly describe their meaning and role to both
+  the browser and developers, replacing generic <div> containers:
+  - <header>: Introductory banner, page title, or branding.
+  - <nav>: Primary navigation links for jumping across sections or pages.
+  - <section>: Thematic grouping of related content (e.g., About Us,
+    Courses, Learning Facilities).
+  - <article>: Self-contained content that stands independently (e.g., a
+    program overview or lab description).
+  - <aside>: Tangentially related sidebar content such as quick facts,
+    placement highlights, or department notices.
+  - <footer>: Closing information, copyright, and contact details.
+
+  Semantic markup improves accessibility for screen readers, boosts SEO,
+  and makes large HTML documents easier to maintain.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  <header>, <nav>, <section>, <article>, <aside>, <footer>, <h1>, <h2>,
+  <h3>, <p>, <b>, <u>, <img>, <a>, <hr>, <center>
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 3 final.html) represents the Department of Computer
+  Science and Engineering at Chitkara University.
+  - <header> & <nav>: Displays the department banner and navigation links
+    to jump directly to page sections.
+  - <section> & <article>: Organizes 'About Us', 'Courses and Subjects'
+    (B.Tech CSE, Course Duration & Academic Structure), 'Internship &
+    Corporate Exposure', and 'Learning Facilities' (Computer Labs, Research
+    Culture, Library).
+  - <aside>: Highlights 'Campus Recruitment & Placement Highlights'.
+  - <footer>: Contains department office contact details.
+
+  Procedure:
+  1. Structure the page skeleton using <header>, <nav>, <section>,
+     <article>, <aside>, and <footer>.
+  2. Populate each semantic block with department headings, text, and images.
+  3. Link <nav> anchors to section IDs and verify navigation in a browser.
+
+EXPECTED OUTPUT:
+  - A well-organized CSE Department webpage with clear semantic regions,
+    working in-page navigation, articles, aside highlights, and footer.
+
+CONCLUSION:
+  The department webpage was successfully built using semantic HTML5
+  elements, improving structural clarity, accessibility, and readability.
+
+NOTES:
+  Referenced local images not included in archive: D:\html images\
+  Top-Ranking-Engineering-College-in-India.jpg, cse-top-banner-pic.jpg,
+  pic07.jpg, cse-prog02 industry.jpg.

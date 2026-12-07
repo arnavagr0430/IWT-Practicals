@@ -1,0 +1,59 @@
+EXPERIMENT NO. 11
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Styling a Webpage Using Inline, Internal, and External CSS
+SOURCE FILES : exp 11 final.html, style11.css
+
+AIM:
+  Create a webpage and style it using inline, internal, and external CSS,
+  demonstrating selectors, colors, units, typography, and basic text
+  styling.
+
+THEORY:
+  CSS (Cascading Style Sheets) controls the presentation of HTML documents
+  and can be applied in three ways (in order of increasing specificity):
+  1. External CSS (<link rel="stylesheet" href="style11.css">): Best for
+     reusable, site-wide styling.
+  2. Internal CSS (<style> inside <head>): Styles a single HTML document.
+  3. Inline CSS (style="..." attribute on an element): Overrides internal
+     and external rules for a specific element.
+
+  Core Styling Concepts:
+  - Selectors: Element (body, h1), Class (.card, .menu), ID (#header-box).
+  - Units: px (absolute), rem (root-relative), and % (container-relative).
+  - Typography & Colors: font-family, font-size, line-height,
+    letter-spacing, font-style, text-align, color, and background-color.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  <link rel="stylesheet">, <style>, style="...", font-family, font-size,
+  line-height, letter-spacing, color, background-color, text-align,
+  text-decoration, padding, margin, border, px, rem, %
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 11 final.html) and stylesheet (style11.css) create the
+  'Arnav Agrawal - Chitkara CSE Student Page'.
+  - External CSS (style11.css): Sets global typography (Arial/Georgia),
+    rem/px sizes, cornsilk background, #header-box, .tagline, .menu,
+    .container (94% width), and .card styling.
+  - Internal CSS (<style>): Styles #goals-section, .tag-title, and
+    .goal-note directly in the <head>.
+  - Inline CSS: Applies direct style attributes on specific elements to
+    demonstrate cascade precedence.
+
+  Procedure:
+  1. Create style11.css with global typography, colors, and layout classes.
+  2. Link style11.css in exp 11 final.html and add an internal <style> block.
+  3. Apply inline style attributes to selected elements and verify cascade
+     behavior in the browser.
+
+EXPECTED OUTPUT:
+  - A styled student hub webpage demonstrating external, internal, and
+    inline CSS rules working together with consistent typography and colors.
+
+CONCLUSION:
+  Inline, internal, and external CSS were successfully implemented to
+  demonstrate selectors, colors, units, typography, and cascade order.
+
+NOTES:
+  Both exp 11 final.html and style11.css must reside in the same folder
+  for the external stylesheet link to load.
