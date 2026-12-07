@@ -51,5 +51,4 @@ CONCLUSION:
   Element, class, ID, attribute, and combined CSS selectors along with
   specificity and inheritance were successfully demonstrated.
 
-NOTES:
-  Referenced local image not included in archive: D:\html images\myimage.jpeg.
+
