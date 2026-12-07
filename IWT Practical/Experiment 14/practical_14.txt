@@ -48,7 +48,4 @@ CONCLUSION:
   A responsive food menu was successfully developed using CSS Flexbox
   alignment, wrapping, direction, and sizing properties.
 
-NOTES:
-  Referenced local images not included in archive: vegburger.webp,
-  sandwich.webp, fries.webp, pizza.webp, coffee.jpg, milkshake.webp
-  (in D:\html images\).
+
