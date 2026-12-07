@@ -54,7 +54,3 @@ CONCLUSION:
   The department webpage was successfully built using semantic HTML5
   elements, improving structural clarity, accessibility, and readability.
 
-NOTES:
-  Referenced local images not included in archive: D:\html images\
-  Top-Ranking-Engineering-College-in-India.jpg, cse-top-banner-pic.jpg,
-  pic07.jpg, cse-prog02 industry.jpg.
