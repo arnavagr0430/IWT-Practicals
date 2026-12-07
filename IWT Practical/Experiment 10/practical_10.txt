@@ -53,5 +53,3 @@ CONCLUSION:
   Accessibility enhancements were successfully applied to the student
   portal, making it usable across assistive technologies and keyboards.
 
-NOTES:
-  Referenced local image not included in archive: D:\html images\myimage.jpeg.
