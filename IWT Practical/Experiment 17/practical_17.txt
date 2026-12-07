@@ -46,7 +46,3 @@ EXPECTED OUTPUT:
 CONCLUSION:
   CSS transforms, transitions, and keyframe animations were successfully
   applied to badges, links, and destination cards.
-
-NOTES:
-  Referenced local images not included in archive: manali.webp,
-  jaipur.webp, goa.webp, shimla.webp (in D:\html images\).
