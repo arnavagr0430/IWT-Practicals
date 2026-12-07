@@ -48,6 +48,3 @@ CONCLUSION:
   A product card layout was successfully designed using CSS box-model
   properties and box-sizing: border-box.
 
-NOTES:
-  Referenced local images not included in archive: nb.webp, penpack.webp,
-  bag.webp, bottle.webp, snack.webp, calculator.webp (in D:\html images\).
