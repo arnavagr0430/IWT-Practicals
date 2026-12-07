@@ -55,7 +55,3 @@ CONCLUSION:
   The college event webpage was successfully created with HTML5 image,
   audio, and video elements and verified in the browser.
 
-NOTES:
-  Referenced local media files not included in archive: diya.webp,
-  cultural.jpg, rangoli.webp, DJ.jpg, Screenshot 2026-10-15 110724.png,
-  crackers.mp3, and celebration.mp4 (in D:\html images\).
