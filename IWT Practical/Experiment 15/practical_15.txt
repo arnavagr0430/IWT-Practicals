@@ -50,7 +50,3 @@ CONCLUSION:
   The responsive news portal was successfully built using relative units,
   viewport scaling, breakpoints, and CSS media queries.
 
-NOTES:
-  Referenced local images not included in archive: ai in education.webp,
-  tech trends.webp, cllg fest1.webp, online learning.webp
-  (in D:\html images\).
