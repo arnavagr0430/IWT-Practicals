@@ -51,5 +51,3 @@ CONCLUSION:
   The course information webpage was successfully developed using ordered,
   unordered, and nested lists, HTML tables, and navigation hyperlinks.
 
-NOTES:
-  Referenced local image not included in archive: D:\html images\tt.jpeg.
