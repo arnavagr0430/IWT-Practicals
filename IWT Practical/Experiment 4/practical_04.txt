@@ -1,0 +1,55 @@
+EXPERIMENT NO. 04
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Course Information Webpage Using Lists, Tables, and Navigation Links
+SOURCE FILES : exp 4 final.html
+
+AIM:
+  Develop a course information webpage using ordered and unordered lists,
+  nested lists, tables, hyperlinks, and navigation links.
+
+THEORY:
+  HTML provides dedicated structures for presenting academic curricula,
+  schedules, and hierarchical information:
+  - Unordered Lists (<ul> with <li>): Present bulleted items where order
+    does not imply sequence (e.g., learning objectives, resources).
+  - Ordered Lists (<ol> with <li>): Present numbered steps or ranked
+    items.
+  - Nested Lists: Placing a <ul> or <ol> inside an <li> creates multi-level
+    outlines for curriculum breakdowns or module topics.
+  - Tables (<table>, <tr>, <th>, <td>): Display tabular data such as
+    timetables, subject codes, and credit distributions.
+  - Navigation & Hyperlinks (<nav>, <a href="#id">): Enable quick jumping
+    between sections on long informational pages.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  <header>, <nav>, <main>, <section>, <footer>, <ol>, <ul>, <li>,
+  <table>, <tr>, <th>, <td>, <a>, <img>, <small>, <b>, <i>, <hr>
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 4 final.html) implements a Course Information Portal for
+  B.Tech Computer Science and Engineering.
+  - <nav>: Provides section links for quick navigation across the portal.
+  - Lists & Nested Lists: Presents 'About the Course & Academic Objectives',
+    'Semester 1 Curriculum & Credit Breakdown', 'Recommended Learning
+    Resources', and 'Expected Learning Outcomes' using <ol>, <ul>, and
+    nested lists.
+  - Tables: Displays 'Semester 1 Subjects & Class Schedule' using <table>,
+    <th>, <tr>, and <td> alongside a timetable image.
+
+  Procedure:
+  1. Create the semantic header, navigation bar, and main container.
+  2. Build ordered, unordered, and nested lists for syllabus and outcomes.
+  3. Create an HTML table for the subject schedule and credit details.
+  4. Add internal anchor links and external reference hyperlinks.
+
+EXPECTED OUTPUT:
+  - A structured course information portal showing lists, nested lists,
+    class schedule tables, timetable image, and working navigation links.
+
+CONCLUSION:
+  The course information webpage was successfully developed using ordered,
+  unordered, and nested lists, HTML tables, and navigation hyperlinks.
+
+NOTES:
+  Referenced local image not included in archive: D:\html images\tt.jpeg.
