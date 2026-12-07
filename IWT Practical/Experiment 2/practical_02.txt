@@ -57,5 +57,4 @@ CONCLUSION:
   A personal profile webpage was successfully created using HTML5 document
   structure, headings, paragraphs, text formatting, comments, and hyperlinks.
 
-NOTES:
-  Referenced local image not included in archive: D:\html images\myimage.jpeg.
+
