@@ -1,0 +1,7 @@
+Experiment 16: CSS Pseudo-Classes and Pseudo-Elements
+
+Aim:
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+About the Code:
+The code (exp 16 final.html) builds a Student Corner page using :hover, :active, and :nth-child(even) pseudo-classes alongside ::before and ::after pseudo-elements to insert decorative markers via CSS content.

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Campus BookSwap & Study Hub - Mini Project integrating HTML5, CSS3, Bootstrap 5, and optimization.">
+    <title>Campus BookSwap &amp; Study Hub | Mini Project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .book-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .book-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+        .book-img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            background-color: #f8f9fa;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary" aria-label="Main Navigation">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Campus BookSwap</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#miniNav" aria-controls="miniNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="miniNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#books">Available Books</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#request">Request / Donate</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-dark text-white text-center py-4 mb-4">
+        <div class="container">
+            <h1 class="h2 fw-bold mb-1">CHITKARA CAMPUS BOOKSWAP &amp; STUDY HUB</h1>
+            <p class="mb-0">Share textbooks, notes, and study guides across semesters</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="books" class="mb-4">
+            <h2 class="h4 text-primary mb-3">Popular Semester 1 Books</h2>
+            <div class="row g-3">
+                <article class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100 book-card">
+                        <img src="https://th.bing.com/th/id/OIP.GIwtSot4HsEv-DqRln7yhQHaLM?w=239&h=361&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                             class="card-img-top book-img" alt="Let Us C Programming Textbook" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">Let Us C (Yashavant Kanetkar)</h3>
+                            <p class="card-text">Good condition, includes handwritten lab notes.</p>
+                            <a href="#request" class="btn btn-primary btn-sm mt-auto align-self-start">Request Swap</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100 book-card">
+                        <img src="https://th.bing.com/th/id/OIP.y0T95z5oNVKgZH4W54kHPgHaJQ?w=179&h=230&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                             class="card-img-top book-img" alt="HTML and CSS Web Design Textbook" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">HTML &amp; CSS Web Design</h3>
+                            <p class="card-text">Covers HTML5 tags, Flexbox, responsive grids, and forms.</p>
+                            <a href="#request" class="btn btn-primary btn-sm mt-auto align-self-start">Request Swap</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-12 col-sm-12 col-md-4">
+                    <div class="card h-100 book-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvDC3m7yLAUL3X0D1TaV3rkHCfEi-7F4rmAkalQfnUd5MduWIl5teKPC9O&s=10"
+                             class="card-img-top book-img" alt="Engineering Mathematics Textbook" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">Engineering Mathematics I</h3>
+                            <p class="card-text">Includes solved question papers and formula summary sheets.</p>
+                            <a href="#request" class="btn btn-primary btn-sm mt-auto align-self-start">Request Swap</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <div class="row g-4 mb-4">
+            <section id="request" class="col-12 col-md-7">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-primary text-white fw-bold">Request or Donate a Book</div>
+                    <div class="card-body">
+                        <form>
+                            <div class="mb-3">
+                                <label for="stuName" class="form-label">Your Name</label>
+                                <input type="text" class="form-control" id="stuName" placeholder="e.g. Arnav Agrawal" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="stuEmail" class="form-label">Chitkara Email</label>
+                                <input type="email" class="form-control" id="stuEmail" placeholder="student@chitkara.edu.in" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="bookTitle" class="form-label">Book Title</label>
+                                <input type="text" class="form-control" id="bookTitle" placeholder="Enter book name" required>
+                            </div>
+                            <button type="submit" class="btn btn-success">Submit</button>
+                            <button type="reset" class="btn btn-outline-secondary">Reset</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="col-12 col-md-5">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white fw-bold">About This Mini Project</div>
+                    <div class="card-body">
+                        <p>
+                            Built as the IWT (26CSE0106) Mini Project combining semantic HTML5,
+                            CSS3 hover transitions, Bootstrap 5 responsive grid &amp; navbar,
+                            lazy-loaded images, and form validation.
+                        </p>
+                        <h3 class="h6 fw-bold text-primary">How BookSwap Works</h3>
+                        <ul class="small mb-3">
+                            <li>Browse available Semester 1 textbooks above.</li>
+                            <li>Submit your Chitkara email and book title in the form.</li>
+                            <li>Exchange books on campus near the Central Library.</li>
+                        </ul>
+                        <p class="mb-0"><strong>Developer:</strong> Arnav Agrawal (B.Tech CSE)</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <p class="mb-0 small">&copy; 2026 Campus BookSwap &amp; Study Hub | IWT Mini Project</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

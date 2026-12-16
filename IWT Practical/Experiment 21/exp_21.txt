@@ -1,0 +1,7 @@
+Experiment 21: Cross-Browser Testing & Resource Optimization
+
+Aim:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+About the Code:
+The code (exp 21 final.html) implements an optimized Annual Fest 2026 webpage using a 3/2/1-column CSS Grid, compressed images with explicit width/height and loading="lazy", and 900px/600px media queries.

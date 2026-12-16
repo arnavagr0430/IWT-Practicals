@@ -1,0 +1,7 @@
+Experiment 19: Bootstrap Student Portal Interface
+
+Aim:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+About the Code:
+The code (exp 19 final.html) creates a CSE Student Portal featuring a collapsible Bootstrap .navbar, 3 subject .card components in a responsive grid, a notices list group, and a styled doubt/leave request form.

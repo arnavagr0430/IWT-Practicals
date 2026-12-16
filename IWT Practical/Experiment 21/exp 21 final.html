@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Annual Fest 2026</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #faf6f6;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #5b1a2a;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        header h1 {
+            font-size: 26px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #fbbf24;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 55px 15px;
+            background: linear-gradient(120deg, #5b1a2a, #9b2c3e);
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1150px;
+            margin: 35px auto;
+        }
+
+        .container h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #5b1a2a;
+        }
+
+        .events {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px #00000015;
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 18px;
+        }
+
+        .card h3 {
+            color: #5b1a2a;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            color: #555;
+        }
+
+        .event-date {
+            color: #b45309;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .notice {
+            background: white;
+            padding: 25px;
+            margin-top: 35px;
+            border-left: 5px solid #9b2c3e;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #5b1a2a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        @media (max-width: 900px) {
+            .events {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+        }
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .events {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                width: 92%;
+            }
+
+            .hero h2 {
+                font-size: 25px;
+            }
+
+            .card img {
+                height: 190px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Annual Fest 2026</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#notice">Guidelines</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Celebrate Innovation &amp; Talent!</h2>
+        <p>Join coding contests, robotics demos, and cultural evenings on campus.</p>
+    </section>
+
+    <main class="container" id="events">
+        <h2>Featured Fest Events</h2>
+
+        <div class="events">
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=700&auto=format&fit=crop&q=75"
+                    alt="Students collaborating at a coding hackathon"
+                    width="700"
+                    height="210"
+                    loading="lazy">
+                <div class="card-content">
+                    <h3>Coding Hackathon</h3>
+                    <p>Build web and software prototypes in a 24-hour team challenge.</p>
+                    <p class="event-date">Date: 12 December</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700&auto=format&fit=crop&q=75"
+                    alt="Hardware and robotics exhibition setup"
+                    width="700"
+                    height="210"
+                    loading="lazy">
+                <div class="card-content">
+                    <h3>Robotics &amp; IoT Expo</h3>
+                    <p>Explore student-built sensors, smart devices, and mini robots.</p>
+                    <p class="event-date">Date: 16 December</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=700&auto=format&fit=crop&q=75"
+                    alt="Stage lights during cultural night concert"
+                    width="700"
+                    height="210"
+                    loading="lazy">
+                <div class="card-content">
+                    <h3>Cultural Night</h3>
+                    <p>An evening of student bands, dance performances, and awards.</p>
+                    <p class="event-date">Date: 22 December</p>
+                </div>
+            </div>
+
+        </div>
+
+        <section class="notice" id="notice">
+            <h2>Registration Guidelines</h2>
+            <p>Carry your valid student ID card to participate in any fest event or workshop.</p>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <p>Contact: fest.committee@university.edu</p>
+        <p>&copy; 2026 University Annual Fest | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

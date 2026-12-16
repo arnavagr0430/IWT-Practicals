@@ -1,0 +1,7 @@
+Experiment 17: CSS Transforms, Transitions, and Animations
+
+Aim:
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+About the Code:
+The code (exp 17 final.html) designs a Travel World page featuring @keyframes gentle-float on the header badge, smooth color transitions on nav links, and transform: scale(1.02) hover zoom on destination cards.

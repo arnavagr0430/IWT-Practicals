@@ -1,0 +1,7 @@
+Experiment 20: Debugging & Validating HTML5 and CSS3
+
+Aim:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+About the Code:
+The code (exp 20 final.html) is a debugged and validated Greenfield Institute website with fixed * { box-sizing: border-box; } alignment, repaired section anchor links (#home, #about, #programs, #contact), Flexbox program cards, and valid HTML5/CSS3.

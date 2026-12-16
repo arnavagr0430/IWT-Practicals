@@ -1,0 +1,52 @@
+EXPERIMENT NO. 23
+============================================================
+SUBJECT      : Internet and Web Technologies (26CSE0106)
+TITLE        : Website Maintenance, Link Checking, Validation, and Accessibility
+SOURCE FILES : exp 23 final.html
+
+AIM:
+  Perform maintenance of the deployed website by updating webpage content,
+  checking and correcting broken links, validating HTML and CSS, and
+  verifying accessibility and responsive behavior across different
+  screen sizes.
+
+THEORY:
+  Ongoing website maintenance keeps a deployed site accurate, reachable,
+  and compliant over time:
+  - Content Updates: Adding new projects, skills, or announcements.
+  - Link Auditing: Checking internal #id anchors and external URLs with
+    rel="noopener" to eliminate 404 or broken links.
+  - Accessibility & Validation: Maintaining aria-label, visible :focus
+    outlines for keyboard users, valid HTML5/CSS3, and responsive
+    breakpoints across mobile, tablet, and desktop.
+
+TAGS / PROPERTIES / CONCEPTS USED:
+  aria-label, a:focus, button:focus, rel="noopener", @media
+  (max-width: 750px), @media (max-width: 550px), W3C Validation
+
+EXPLANATION & PROCEDURE:
+  The webpage (exp 23 final.html) represents v1.1 of Arnav Agrawal's
+  deployed portfolio after routine maintenance.
+  - Content Updated: Expanded skills list and added 'CodeUtsav 2026 Event
+    Page' to the project grid (upgraded from 2 to 3 columns).
+  - Links & Accessibility: Verified all #section links and external
+    Chitkara University link, added aria-label="Primary Navigation", and
+    added a gold :focus outline.
+  - Responsive Check: Added 750px and 550px media queries.
+
+  Procedure:
+  1. Update content and add the Maintenance Log section.
+  2. Test all internal and external links in the browser.
+  3. Validate HTML5/CSS3 and test keyboard Tab navigation and resizing.
+  4. Commit and push the updated index.html to GitHub Pages.
+
+EXPECTED OUTPUT:
+  - An updated, accessible, and link-verified v1.1 portfolio ready for
+    re-deployment on GitHub Pages.
+
+CONCLUSION:
+  Website maintenance was successfully performed, ensuring updated
+  content, working links, valid code, and accessible responsive design.
+
+NOTES:
+  Push updated file as index.html to refresh the live GitHub Pages site.

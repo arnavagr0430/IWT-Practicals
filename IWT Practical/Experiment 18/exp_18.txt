@@ -1,0 +1,7 @@
+Experiment 18: Bootstrap Grid System and Utility Classes
+
+Aim:
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+About the Code:
+The code (exp 18 final.html) builds a Chitkara Tech & Coding Club page using Bootstrap 5.3.3 CDN, .container, .row, responsive .col-12/.col-sm-6/.col-md-4 columns, and utility classes (bg-primary, p-3, mb-4, rounded, shadow-sm).

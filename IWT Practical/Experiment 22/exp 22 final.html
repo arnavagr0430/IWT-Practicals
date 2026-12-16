@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio and web development showcase of Arnav Agrawal.">
+    <title>Arnav Agrawal - Student Portfolio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.5;
+            background-color: cornsilk;
+            color: darkslategray;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 18px 14px;
+        }
+        header h1 {
+            margin: 0 0 4px 0;
+            font-size: 24px;
+        }
+        header p {
+            margin: 0;
+        }
+        nav {
+            background-color: steelblue;
+            text-align: center;
+            padding: 8px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 12px;
+        }
+        nav a:hover {
+            color: gold;
+        }
+        main {
+            width: 90%;
+            max-width: 960px;
+            margin: 16px auto;
+        }
+        .panel {
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 14px;
+            margin-bottom: 14px;
+        }
+        .panel h2 {
+            margin-top: 0;
+            margin-bottom: 8px;
+            color: navy;
+            font-size: 18px;
+        }
+        .skill-list {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .skill-list li {
+            margin-bottom: 4px;
+        }
+        .project-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .project-item {
+            flex-basis: 48%;
+            flex-grow: 1;
+            background-color: aliceblue;
+            border: 1px solid steelblue;
+            padding: 12px;
+        }
+        .project-item h3 {
+            margin-top: 0;
+            margin-bottom: 6px;
+            color: navy;
+        }
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+        footer p {
+            margin: 0;
+        }
+        @media (max-width: 600px) {
+            .project-item {
+                flex-basis: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ARNAV AGRAWAL</h1>
+        <p>B.Tech CSE Student | Chitkara University</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+    </nav>
+
+    <main>
+        <section id="about" class="panel">
+            <h2>About Me</h2>
+            <p>
+                I am a first-year Computer Science &amp; Engineering student at Chitkara University
+                learning HTML5, CSS3, Bootstrap, and C programming. I enjoy building simple,
+                organized webpages and deploying static websites on GitHub Pages.
+            </p>
+        </section>
+
+        <section id="skills" class="panel">
+            <h2>Technical Skills</h2>
+            <ul class="skill-list">
+                <li><strong>Web Basics:</strong> Semantic HTML5, forms, tables, and media elements</li>
+                <li><strong>Styling:</strong> CSS3 Box Model, Flexbox, and responsive media queries</li>
+                <li><strong>Frameworks &amp; Tools:</strong> Bootstrap 5, C Programming, and GitHub Pages</li>
+            </ul>
+        </section>
+
+        <section id="projects" class="panel">
+            <h2>IWT Practical Projects</h2>
+            <div class="project-list">
+                <article class="project-item">
+                    <h3>Student ERP &amp; Gate Pass Portal</h3>
+                    <p>An online student portal for viewing semester attendance and applying for hostel gate passes.</p>
+                </article>
+                <article class="project-item">
+                    <h3>Campus Caf&eacute; &amp; News Grid</h3>
+                    <p>A food menu and campus news website featuring daily specials and student announcements.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Arnav Agrawal | Hosted on GitHub Pages</p>
+    </footer>
+
+</body>
+</html>

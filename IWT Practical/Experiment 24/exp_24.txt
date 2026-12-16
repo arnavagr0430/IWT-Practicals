@@ -1,0 +1,7 @@
+Experiment 24: Mini Project: Complete Responsive Website
+
+Aim:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+About the Code:
+The code (exp 24 final.html) builds the Campus BookSwap & Study Hub mini project combining semantic HTML5, Bootstrap 5 navbar/grid/cards/forms, CSS3 hover transitions, lazy-loaded compressed images, and GitHub Pages readiness.

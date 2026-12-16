@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: snow;
+            color: darkslategray;
+            line-height: 1.5;
+        }
+        header {
+            background-color: darkred;
+            color: white;
+            padding: 14px 5%;
+            border-bottom: 4px solid gold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        nav {
+            display: flex;
+            gap: 18px;
+        }
+        nav a, footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: gold;
+        }
+        .banner {
+            background-color: cornsilk;
+            border-bottom: 1px solid lightgray;
+            padding: 28px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .banner h1 {
+            font-size: 28px;
+            color: darkred;
+            margin-bottom: 6px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: darkred;
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background-color: firebrick;
+        }
+        main {
+            width: 90%;
+            margin: 22px auto;
+        }
+        section {
+            margin-bottom: 24px;
+        }
+        h2 {
+            color: darkred;
+            margin-bottom: 12px;
+            border-left: 4px solid darkred;
+            padding-left: 10px;
+        }
+        .about-box {
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 16px;
+        }
+        .program-list {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: white;
+            flex: 1 1 240px;
+            padding: 16px;
+            border: 1px solid lightgray;
+            border-top: 4px solid darkred;
+        }
+        .card h3 {
+            color: firebrick;
+            margin-bottom: 6px;
+        }
+        .card a {
+            display: inline-block;
+            margin-top: 8px;
+            color: darkred;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .contact-wrap {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .contact-info, form {
+            flex: 1 1 300px;
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 18px;
+        }
+        .contact-info p {
+            margin-bottom: 8px;
+        }
+        label {
+            display: block;
+            margin: 8px 0 4px;
+            font-weight: bold;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid silver;
+            font-family: inherit;
+        }
+        button {
+            margin-top: 12px;
+            padding: 9px 18px;
+            background-color: darkred;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: firebrick;
+        }
+        footer {
+            background-color: darkred;
+            color: white;
+            text-align: center;
+            padding: 14px;
+        }
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">CHITKARA UNIVERSITY</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#programs">Programs</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="banner" id="home">
+        <div>
+            <h1>Welcome to Chitkara University</h1>
+            <p>Quality Technical Education &amp; Practical Learning</p>
+        </div>
+        <a href="#programs" class="btn">Explore Programs</a>
+    </section>
+
+    <main>
+        <section id="about">
+            <h2>About Our University</h2>
+            <div class="about-box">
+                <p>
+                    Chitkara University focuses on hands-on engineering education, strong fundamentals,
+                    and career readiness for undergraduate students. Our faculty and computer labs help
+                    students build practical projects from semester one.
+                </p>
+            </div>
+        </section>
+
+        <section id="programs">
+            <h2>Our Academic Programs</h2>
+            <div class="program-list">
+                <div class="card">
+                    <h3>B.Tech CSE</h3>
+                    <p>Core computer science, algorithms, and web technologies.</p>
+                    <a href="#contact">Apply / Enquire</a>
+                </div>
+                <div class="card">
+                    <h3>B.Tech AI &amp; Data Science</h3>
+                    <p>Python, data analytics, and machine learning foundations.</p>
+                    <a href="#contact">Apply / Enquire</a>
+                </div>
+                <div class="card">
+                    <h3>MCA</h3>
+                    <p>Advanced software engineering and cloud applications.</p>
+                    <a href="#contact">Apply / Enquire</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Admissions &amp; Contact</h2>
+            <div class="contact-wrap">
+                <div class="contact-info">
+                    <p><strong>Campus Address:</strong> Chandigarh-Patiala National Highway (NH-64), Punjab</p>
+                    <p><strong>Admissions Helpline:</strong> +91 95xxxxxxxx</p>
+                    <p><strong>Email:</strong> admissions@chitkara.edu.in</p>
+                    <p><strong>Office Hours:</strong> Monday to Saturday, 9:00 AM - 5:00 PM</p>
+                </div>
+                <form action="#" method="get">
+                    <label for="name">Student Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <label for="message">Query</label>
+                    <textarea id="message" name="message" rows="3" placeholder="Write your question"></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University. All Rights Reserved.</p>
+        <a href="#home">Back to Top &uarr;</a>
+    </footer>
+
+</body>
+</html>
